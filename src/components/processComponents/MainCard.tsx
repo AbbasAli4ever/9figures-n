@@ -35,7 +35,7 @@ const MainCard: React.FC<MainCardProps> = ({
       <div className="absolute top-3 inset-0 flex justify-center items-start z-0">
         <h1
           className="font-bold text-white/10 whitespace-nowrap pointer-events-none select-none leading-none"
-          style={{ fontSize: "7vw" }} // scales with viewport
+          style={{ fontSize: "4vw" }} // scales with viewport
         >
           {title}
         </h1>

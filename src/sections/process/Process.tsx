@@ -76,55 +76,58 @@ const Process: React.FC = () => {
 
   return (
     <section
-      id="process"
-      className="w-full h-auto flex flex-col items-center justify-center text-white px-4 sm:px-6 lg:px-12 py-20 lg:py-40  bg-[url('/process/backgroundImg.png')] bg-no-repeat bg-cover bg-top-center relative"
-      
+  id="process"
+  className="w-full h-auto flex flex-col items-center justify-center text-white px-4 sm:px-6 lg:px-12 py-20 lg:py-40 bg-[url('/process/backgroundImg.png')] bg-no-repeat bg-cover bg-top-center relative"
+>
+  <div className="w-full max-w-7xl flex flex-col gap-10">
+    {/* Heading aligned with the cards */}
+    <h2
+      ref={headingRef}
+      className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white"
     >
-      {/* Heading top-right */}
-      <h2
-        ref={headingRef}
-        className="absolute top-15 lg:top-30 left-12 text-2xl sm:text-3xl lg:text-4xl font-bold text-white"
-      >
-        How&nbsp;We&nbsp;Work
-      </h2>
+      How&nbsp;We&nbsp;Work
+    </h2>
 
-      <div
-        className="
-          flex flex-col-reverse lg:flex-row 
-          items-center lg:items-start
-          gap-8 lg:gap-16 w-full max-w-7xl mt-10
-        "
-      >
-        {/* Left: Toggle Cards */}
-        <div
-          className="
-            flex flex-row lg:flex-col 
-            gap-4 sm:gap-6 
-            w-full lg:w-1/3 justify-center lg:justify-start
-          "
-        >
-          {toggleData.map((item) => (
-            <ToggleCard
-              key={item.id}
-              title={`${item.id}. ${item.title}`}
-              active={active.id === item.id}
-              onClick={() => setActive(item)}
-            />
-          ))}
-        </div>
+    {/* Cards container */}
+    <div
+  className="
+    flex flex-col-reverse lg:flex-row 
+    items-center lg:items-start
+    gap-8 lg:gap-12 xl:gap-16 w-full
+  "
+>
+  {/* Left: Toggle Cards */}
+  <div
+    className="
+      flex flex-row lg:flex-col 
+      gap-4 sm:gap-6 
+      w-full lg:w-2/5 xl:w-1/3 
+      justify-center lg:justify-start
+    "
+  >
+    {toggleData.map((item) => (
+      <ToggleCard
+        key={item.id}
+        title={`${item.id}. ${item.title}`}
+        active={active.id === item.id}
+        onClick={() => setActive(item)}
+      />
+    ))}
+  </div>
 
-        {/* Right: Main Card */}
-        <div className="w-full lg:w-2/3 flex justify-center">
-          <MainCard
-            title={active.title}
-            description={active.description}
-            image={active.image}
-            cardWidth={active.cardWidth}
-            cardHeight={active.cardHeight}
-          />
-        </div>
-      </div>
-    </section>
+  {/* Right: Main Card */}
+  <div className="w-full lg:w-3/5 xl:w-2/3 flex justify-center">
+    <MainCard
+      title={active.title}
+      description={active.description}
+      image={active.image}
+      cardWidth={active.cardWidth}
+      cardHeight={active.cardHeight}
+    />
+  </div>
+</div>
+  </div>
+</section>
   );
 };
 

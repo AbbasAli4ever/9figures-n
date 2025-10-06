@@ -22,7 +22,7 @@ const Hero = () => {
     >
       <div className="w-full max-w-3xl">
         {/* Heading */}
-        <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 leading-tight">
+        <h1 className="text-3xl sm:text-4xl md:text-5xl  font-bold mb-4 leading-tight">
           We Don’t Just Market. We Make Brands{" "}
           <span className="bg-gradient-to-r from-[#D12020] to-[#791010] bg-clip-text text-transparent">
             Unstoppable

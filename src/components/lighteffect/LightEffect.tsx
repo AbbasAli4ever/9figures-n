@@ -30,10 +30,10 @@ const LightEffect = () => {
   return (
     <div ref={lightRef}>
       {/* Left Light */}
-      <div className="fixed top-0 left-0 h-full w-60 pointer-events-none z-50 bg-gradient-to-r from-[#D12020]/50 via-transparent to-transparent blur-[100px] animate-floatY"></div>
+      <div className="fixed top-0 left-0 h-full w-60 pointer-events-none z-50 bg-gradient-to-r from-[#D12020]/50 via-transparent to-transparent blur-[70px] animate-floatY"></div>
 
       {/* Right Light */}
-      <div className="fixed top-0 right-0 h-full w-60 pointer-events-none z-50 bg-gradient-to-l from-[#D12020]/50 via-transparent to-transparent blur-[100px] animate-floatY"></div>
+      <div className="fixed top-0 right-0 h-full w-60 pointer-events-none z-50 bg-gradient-to-l from-[#D12020]/50 via-transparent to-transparent blur-[70px] animate-floatY"></div>
     </div>
   );
 };

@@ -55,6 +55,7 @@ const Rocket = () => {
           object-contain
         "
         priority
+        unoptimized
       />
 
       {/* Cloud full width */}

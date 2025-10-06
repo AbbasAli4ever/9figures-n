@@ -5,19 +5,19 @@ import Slider from "./Slider";
 
 const CurvedLines: React.FC = () => {
   const lines = 5;
-  const vbWidth = 1000;
+  const vbWidth = 1400;
   const vbHeight = 400;
   const margin = -20;
   const gap = (vbHeight - 2 * margin) / (lines - 1);
   const baseCurve = gap * 0.9;
   const curveMultipliers = [2, 1, 0.0001, -1, -2];
-  const strokeWidth = 1;
+  const strokeWidth = 0.5;
 
   return (
     <div
       className="
         relative w-full 
-        h-[250px] sm:h-[300px] md:h-[400px] 
+        h-[250px] sm:h-[300px] md:h-[450px] 
         bg-transparent overflow-visible mt-20 sm:mt-32 md:mt-40
       "
     >

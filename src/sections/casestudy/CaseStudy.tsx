@@ -66,7 +66,7 @@ const CaseStudy: React.FC = () => {
         cardRef.current,
         { y: 200, opacity: 0 },
         { y: 0, opacity: 1, duration: 1.5, ease: "power3.out" },
-        "-=1"
+        "<"
       );
     }
   }, []);
@@ -99,7 +99,7 @@ const CaseStudy: React.FC = () => {
         ref={frontImagesRef}
         className="absolute -bottom-10 md:-bottom-5 z-20 h-[40vh] w-full md:h-[400px]"
       >
-        <div className="absolute -left-[15vw] h-full w-[70vw] md:left-0 md:w-[60%]">
+        <div className="absolute -left-[15vw] h-full w-[70vw] md:-left-15 md:w-[60%]">
           <Image
             src="/CaseStudy/Mountains.png"
             alt="Front Image 1"
@@ -108,7 +108,7 @@ const CaseStudy: React.FC = () => {
             sizes="(min-width: 768px) 60vw, 70vw"
           />
         </div>
-        <div className="absolute -right-[15vw] h-full w-[70vw] md:right-0 md:w-[60%]">
+        <div className="absolute -right-[15vw] h-full w-[70vw] md:-right-10 md:w-[60%]">
           <Image
             src="/CaseStudy/Mountains.png"
             alt="Front Image 2"
@@ -124,7 +124,7 @@ const CaseStudy: React.FC = () => {
         ref={backImagesRef}
         className="absolute bottom-5 sm:bottom-10 md-bottom-15 lg-bottom-20 z-10 h-[40vh] w-full opacity-40 md:h-[400px]"
       >
-        <div className="absolute -left-[10vw] h-full w-[70vw] md:left-0 md:w-[60%]">
+        <div className="absolute -left-[10vw] h-full w-[70vw] md:-left-16 md:w-[60%]">
           <Image
             src="/CaseStudy/Clouds.png"
             alt="Back Image 1"

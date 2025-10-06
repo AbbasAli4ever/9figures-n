@@ -22,17 +22,14 @@ const Navbar = () => {
   useEffect(() => {
     gsap.fromTo(
       navRef.current,
-      { y: -150, opacity: 0 }, // starting point (above screen, hidden)
-      { y: 0, opacity: 1, duration: 6, ease: "power3.out" } // smooth slide down
+      { y: -150, opacity: 0 },
+      { y: 0, opacity: 1, duration: 1.2, ease: "power3.out" }
     );
   }, []);
 
   return (
     <>
-      <nav
-        ref={navRef}
-        className="w-full bg-transparent shadow-md"
-      >
+      <nav ref={navRef} className="w-full bg-transparent shadow-md">
         <div className="container mx-auto px-4 flex items-center justify-between h-16">
           {/* Left - Logo */}
           <Link href="/">
@@ -46,8 +43,8 @@ const Navbar = () => {
             />
           </Link>
 
-          {/* Center - Pages */}
-          <div className="hidden md:flex space-x-8">
+          {/* Center - Pages (Desktop only) */}
+          <div className="hidden lg:flex space-x-8">
             {pages.map((page) => (
               <Link
                 key={page.name}
@@ -59,25 +56,25 @@ const Navbar = () => {
             ))}
           </div>
 
-          {/* Right - Button */}
-          <div className="hidden md:block">
-            <Button text="GET A QUOTE" textSize="text-sm"/>
+          {/* Right - Button (Desktop only) */}
+          <div className="hidden lg:block">
+            <Button text="GET A QUOTE" textSize="text-sm" />
           </div>
 
-          {/* Mobile Menu Button */}
-          <div className="md:hidden">
+          {/* Mobile/Tablet Menu Button */}
+          <div className="lg:hidden">
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="text-gray-700 focus:outline-none"
+              className="text-white text-2xl focus:outline-none"
             >
               ☰
             </button>
           </div>
         </div>
 
-        {/* Mobile Dropdown */}
+        {/* Mobile/Tablet Dropdown */}
         {isOpen && (
-          <div className="md:hidden bg-transparent shadow-lg px-4 py-2 space-y-2">
+          <div className="lg:hidden bg-black/80 backdrop-blur-sm shadow-lg px-4 py-4 space-y-4">
             {pages.map((page) => (
               <Link
                 key={page.name}
@@ -90,6 +87,8 @@ const Navbar = () => {
             <Button text="GET A QUOTE" width="w-full" height="h-11" />
           </div>
         )}
+
+        {/* Bottom Red Divider */}
         <div className="w-full h-[1px]">
           <div className="w-full h-full bg-gradient-to-r from-transparent via-[#D12020] to-transparent opacity-60" />
         </div>

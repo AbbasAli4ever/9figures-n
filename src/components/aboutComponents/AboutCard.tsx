@@ -21,7 +21,7 @@ const AboutCard = ({ title, line1, line2 }: AboutCardProps) => {
     if (containerRef.current) {
       gsap.fromTo(
         containerRef.current,
-        { y: 100, scale: 0.6, opacity: 0 },
+        { y: 100, scale: 0.8, opacity: 0 },
         {
           y: 0,
           scale: 1,
@@ -49,26 +49,26 @@ const AboutCard = ({ title, line1, line2 }: AboutCardProps) => {
       </h2>
 
       {/* GIF Positioned Above / Outside Card */}
-      <div className="absolute -bottom-6 sm:-bottom-10 md:-bottom-14 right-2 sm:right-4 md:right-6 z-10">
+      <div className="absolute -bottom-6 sm:-bottom-10 md:-bottom-15 lg:-bottom-25 right-0 md:right-8 lg:right-15  z-10">
         <Image
           src={ArrowGif}
           alt="Animated GIF"
           width={120}
           height={120}
           unoptimized
-          className="drop-shadow-lg w-16 sm:w-20 md:w-24 lg:w-50 h-auto"
+          className="drop-shadow-lg w-16 sm:w-20 md:w-24 lg:w-60 h-auto"
         />
       </div>
 
       {/* Card */}
       <div
-  className="relative w-[92%] sm:w-[88%] md:w-[82%] h-auto lg:h-[450px] bg-[#1F1615] p-4 sm:p-6 md:p-8 lg:p-10 rounded-xl text-center flex flex-col items-center justify-center overflow-hidden z-0"
+  className="relative w-[92%] sm:w-[88%] md:w-[82%] lg:w-[75%] h-auto lg:h-[450px] bg-[#1F1615] p-4 sm:p-6 md:p-8 lg:p-10 rounded-xl text-center flex flex-col items-center justify-center overflow-hidden z-0"
   style={{ boxShadow: "inset 0 0 4px gray" }}
 >
-        <p className="text-sm sm:text-base md:text-lg lg:text-2xl font-medium text-gray-200 leading-relaxed mb-2 sm:mb-4 md:mb-5 lg:mb-6">
+        <p className="text-sm sm:text-base md:text-xl lg:text-2xl font-medium text-gray-200 leading-relaxed mb-2 sm:mb-4 md:mb-5 lg:mb-6">
           {line1}
         </p>
-        <p className="text-sm sm:text-base md:text-lg lg:text-2xl font-medium text-gray-200 leading-relaxed">
+        <p className="text-sm sm:text-base md:text-xl lg:text-2xl font-medium text-gray-200 leading-relaxed">
           {line2}
         </p>
 

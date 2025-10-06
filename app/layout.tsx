@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Poppins } from "next/font/google";
 import "./globals.css";
 import LightEffect from "@/src/components/lighteffect/LightEffect";
 
@@ -8,14 +8,10 @@ import Navbar from "@/src/components/navbar/Navbar";
 import Newsletter from "@/src/sections/newsletter/Newsletter";
 import Footer from "@/src/sections/footer/Footer";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const poppins = Poppins({
   subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"], 
+  variable: "--font-poppins", // makes a CSS variable
 });
 
 export const metadata: Metadata = {
@@ -31,8 +27,11 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased relative`}
+        className={`${poppins.variable} antialiased relative`}
       >
+        {/* Light Effect */}
+        <LightEffect />
+
         {/* Common layout elements */}
         <Navbar />
         <main className="flex-1">{children}</main>

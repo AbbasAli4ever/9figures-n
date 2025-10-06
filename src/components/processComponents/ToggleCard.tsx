@@ -59,11 +59,12 @@ const ToggleCard: React.FC<ToggleCardProps> = ({ title, active, onClick }) => {
     <button
       onClick={onClick}
       className={`relative 
-        w-[300px] h-[90px]       /* base for mobile */
-        sm:w-[340px] sm:h-[100px] /* tablet */
-        lg:w-[390px] lg:h-[120px] /* desktop */
+        w-[280px] h-[80px]           /* base (mobile) */
+        sm:w-[320px] sm:h-[95px]     /* tablet */
+        lg:w-[300px] lg:h-[85px]     /* laptop: smaller so it aligns with main card */
+        xl:w-[360px] xl:h-[110px]    /* desktop */
         rounded-2xl 
-        flex px-4 sm:px-6 py-6 
+        flex px-4 sm:px-6 py-4 
         justify-between items-center 
         transition-all overflow-hidden
         ${
@@ -75,16 +76,16 @@ const ToggleCard: React.FC<ToggleCardProps> = ({ title, active, onClick }) => {
       style={{ boxShadow: "inset 0 0 5px gray" }}
     >
       {/* Title */}
-      <h3 className="text-[10px] sm:text-[20px] lg:text-2xl font-bold text-white">
+      <h3 className="text-xs sm:text-base lg:text-sm xl:text-lg font-bold text-white">
         {title}
       </h3>
 
       {/* Arrow Icon Container */}
       <div
         className="relative 
-          w-[36px] h-[36px] sm:w-[44px] sm:h-[44px] lg:w-[50px] lg:h-[50px] 
-          bg-[#1F1615] rounded-2xl 
-          flex justify-center items-center cursor-pointer overflow-hidden
+          w-[32px] h-[32px] sm:w-[40px] sm:h-[40px] lg:w-[36px] lg:h-[36px] xl:w-[44px] xl:h-[44px]
+          bg-[#1F1615] rounded-2xl
+          hidden md:flex justify-center items-center cursor-pointer overflow-hidden
         "
         style={{ boxShadow: "inset 0 0 5px gray" }}
         onMouseEnter={handleEnter}
@@ -95,9 +96,9 @@ const ToggleCard: React.FC<ToggleCardProps> = ({ title, active, onClick }) => {
           <Image
             src="/process/RedArrowIcon.png"
             alt="Arrow Icon"
-            width={32}
-            height={32}
-            className="object-contain -rotate-135 sm:w-[36px] sm:h-[36px] lg:w-[40px] lg:h-[40px]"
+            width={28}
+            height={28}
+            className="object-contain -rotate-135 sm:w-[32px] sm:h-[32px] lg:w-[28px] lg:h-[28px] xl:w-[36px] xl:h-[36px]"
           />
         </div>
 
@@ -106,15 +107,15 @@ const ToggleCard: React.FC<ToggleCardProps> = ({ title, active, onClick }) => {
           <Image
             src="/process/RedArrowIcon.png"
             alt="Replacement Arrow"
-            width={32}
-            height={32}
-            className="object-contain -rotate-135 sm:w-[20px] sm:h-[20px] lg:w-[40px] lg:h-[40px]"
+            width={28}
+            height={28}
+            className="object-contain -rotate-135 sm:w-[20px] sm:h-[20px] lg:w-[28px] lg:h-[28px] xl:w-[36px] xl:h-[36px]"
           />
         </div>
       </div>
 
       {/* Glow Effect */}
-      <div className="absolute right-10 -bottom-8 sm:right-12 sm:-bottom-8 lg:right-20 lg:-bottom-10 w-[100px] sm:w-[130px] lg:w-[150px] h-14 sm:h-16 lg:h-20 bg-gradient-to-tr from-[#D12020]/50 via-[#D12020]/70 to-transparent blur-[40px] sm:blur-[45px] lg:blur-[50px] rounded-full pointer-events-none" />
+      <div className="absolute right-8 -bottom-6 sm:right-10 sm:-bottom-7 lg:right-12 lg:-bottom-7 xl:right-16 xl:-bottom-9 w-[80px] sm:w-[110px] lg:w-[100px] xl:w-[140px] h-12 sm:h-14 lg:h-12 xl:h-16 bg-gradient-to-tr from-[#D12020]/50 via-[#D12020]/70 to-transparent blur-[35px] sm:blur-[40px] lg:blur-[35px] xl:blur-[50px] rounded-full pointer-events-none" />
     </button>
   );
 };
