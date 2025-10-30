@@ -20,19 +20,22 @@ const Hero = () => {
       ref={heroRef}
       className="flex items-center justify-center min-h-[50vh] sm:min-h-[60vh] lg:min-h-[80vh] bg-transparent text-center px-4 mb-12"
     >
-      <div className="w-full max-w-3xl">
+      <div className="max-w-6xl ">
         {/* Heading */}
-        <h1 className="text-3xl sm:text-4xl md:text-5xl  font-bold mb-4 leading-tight">
-          We Don’t Just Market. We Make Brands{" "}
-          <span className="bg-gradient-to-r from-[#D12020] to-[#791010] bg-clip-text text-transparent">
-            Unstoppable
+        <h1 className="flex flex-col text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold mb-4 leading-tight">
+          <span>We Don’t Just Market.</span>
+          <span className="mt-2">
+            <span>We Make Brands </span>
+            <span className="bg-gradient-to-r from-[#D12020] to-[#791010] bg-clip-text text-transparent">
+              Unstoppable
+            </span>
           </span>
         </h1>
 
         {/* Paragraph */}
-        <p className="text-base sm:text-lg md:text-xl text-gray-600 mb-6 px-2 sm:px-6">
-          From zero to nine figures — we craft digital strategies and
-          creative campaigns that don’t just look good, they sell.
+        <p className="flex flex-col  text-base sm:text-lg md:text-xl text-white/60 mb-6 px-2 sm:px-6">
+          <span>From zero to nine figures — we craft digital strategies and</span>
+         <span>creative campaigns that don’t just look good, they sell.</span>
         </p>
 
         {/* Button */}
