@@ -1,0 +1,12 @@
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="20" rx="10" fill="#FFDD00"/>
+<g clip-path="url(#clip0_495_10899)">
+<path d="M10 14.125V5.875" stroke="#060D2F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6.625 9.25L10 5.875L13.375 9.25" stroke="#060D2F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<clipPath id="clip0_495_10899">
+<rect width="12" height="12" fill="white" transform="translate(4 4)"/>
+</clipPath>
+</defs>
+</svg>
