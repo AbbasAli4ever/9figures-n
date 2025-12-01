@@ -1,0 +1,129 @@
+import React from "react";
+import { Button } from "../../../../components/ui/button";
+
+const companyLinks = [
+  { label: "Home" },
+  { label: "About" },
+  { label: "Services" },
+  { label: "Projects" },
+  { label: "Career" },
+];
+
+const socialLinks = [
+  { icon: "/phone-1.svg", label: "Facebook" },
+  { icon: "/phone-2.svg", label: "Instagram" },
+  { icon: "/phone-5.svg", label: "Tiktok" },
+  { icon: "/phone-3.svg", label: "Youtube" },
+  { icon: "/phone-4.svg", label: "Linkedin" },
+];
+
+export const FooterSection = (): JSX.Element => {
+  return (
+    <footer className="relative w-full bg-[#0c112a] overflow-hidden">
+      <div className="relative z-10 max-w-[1280px] mx-auto px-5 lg:px-20">
+        <div className="pt-[150px] pb-[98px]">
+          <div className="flex flex-col lg:flex-row items-start justify-between gap-12 lg:gap-24">
+            <div className="flex flex-col items-start gap-6 max-w-[641px]">
+              <img
+                className="w-[238px] h-[55px]"
+                alt="9Figures Logo"
+                src="/group-4-1-2.png"
+              />
+
+              <p className="[font-family:'Outfit',Helvetica] text-[32px] leading-[48px] tracking-[0]">
+                <span className="font-light text-white">
+                  Scale Beyond Seven &amp; Eight Figures.Build The&nbsp;&nbsp;
+                </span>
+                <span className="font-medium text-[#ffdd00]">Nine-Figure</span>
+                <span className="font-light text-white">
+                  &nbsp;&nbsp;Brand You Were Born To Lead.
+                </span>
+              </p>
+            </div>
+
+            <div className="flex flex-col sm:flex-row items-start gap-12 sm:gap-24">
+              <nav className="flex flex-col items-start gap-6">
+                <h3 className="[font-family:'Outfit',Helvetica] font-medium text-white text-xl tracking-[0] leading-[24.0px]">
+                  Company
+                </h3>
+
+                <ul className="flex flex-col items-start gap-3">
+                  {companyLinks.map((link, index) => (
+                    <li key={index}>
+                      <a
+                        href="#"
+                        className="font-p2 font-[number:var(--p2-font-weight)] text-[#fefefe99] text-[length:var(--p2-font-size)] tracking-[var(--p2-letter-spacing)] leading-[var(--p2-line-height)] [font-style:var(--p2-font-style)] hover:text-white transition-colors"
+                      >
+                        {link.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+
+              <nav className="flex flex-col items-start gap-6">
+                <h3 className="[font-family:'Outfit',Helvetica] font-medium text-white text-xl tracking-[0] leading-[24.0px]">
+                  Connect With Us
+                </h3>
+
+                <ul className="flex flex-col items-start gap-3">
+                  {socialLinks.map((link, index) => (
+                    <li key={index}>
+                      <a
+                        href="#"
+                        className="flex items-center gap-2 font-p2 font-[number:var(--p2-font-weight)] text-[#fefefe99] text-[length:var(--p2-font-size)] tracking-[var(--p2-letter-spacing)] leading-[var(--p2-line-height)] [font-style:var(--p2-font-style)] hover:text-white transition-colors"
+                      >
+                        <img
+                          className="w-5 h-5"
+                          alt={link.label}
+                          src={link.icon}
+                        />
+                        <span>{link.label}</span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            </div>
+          </div>
+        </div>
+
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 py-8 border-t border-[#ffffff1a]">
+          <p className="[font-family:'Outfit',Helvetica] font-medium text-white text-sm tracking-[0] leading-[21px] text-center sm:text-left">
+            © 2025 All Right Reserved by 9FIGURES
+          </p>
+
+          <Button
+            variant="outline"
+            className="inline-flex items-center gap-3 px-3 py-2 rounded-[48px] border border-[#ffffff4c] bg-transparent hover:bg-white/10 transition-colors"
+          >
+            <img className="w-5 h-5" alt="Back to top" src="/phone.svg" />
+            <span className="[font-family:'Outfit',Helvetica] font-medium text-white text-base tracking-[0] leading-[19.2px]">
+              Back To Top
+            </span>
+          </Button>
+        </div>
+      </div>
+
+      <div className="absolute top-[345px] left-[-679px] w-[2119px] h-[1158px] rounded-[1059.5px/579px] blur-[174.85px] [background:radial-gradient(50%_50%_at_50%_50%,rgba(32,98,186,1)_0%,rgba(165,33,191,0)_100%)] pointer-events-none" />
+
+      <img
+        className="absolute top-[-162px] left-[-197px] w-[744px] h-[523px] pointer-events-none"
+        alt="Vector decoration"
+        src="/vector.svg"
+      />
+
+      <img
+        className="absolute top-[85px] left-[289px] w-[744px] h-[523px] pointer-events-none"
+        alt="Vector decoration"
+        src="/vector.svg"
+      />
+
+      <img
+        className="absolute top-80 left-[780px] w-[744px] h-[523px] pointer-events-none"
+        alt="Vector decoration"
+        src="/vector.svg"
+      />
+    </footer>
+  );
+};

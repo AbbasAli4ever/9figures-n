@@ -1,0 +1,136 @@
+"use client";
+
+import React, { useEffect, useState, useRef } from "react";
+import { Card, CardContent } from "../../../../components/ui/card";
+import { motion, useInView } from "framer-motion";
+
+const counterDigits = [
+  {
+    digits: ["123456789", "45678", "567", "45678", "0123456789", "123456789", "0123456789"],
+    description: "Revenue Generated For\nclients Since 2023",
+  },
+  {
+    digits: ["0123456789", "123456789", "567", "45678", "123456789", "45678", "0123456789"],
+    description: "Record Revenue\nfrom A Single Creative",
+  },
+  {
+    digits: ["123456789", "45678", "45678", "567", "123456789", "0123456789", "0123456789"],
+    description: "Creatives Produced\nsince 2023",
+  },
+];
+
+const digitHeight = 52; // height of one number
+
+export const FeaturesSection = (): JSX.Element => {
+  const sectionRef = useRef<HTMLDivElement>(null);
+  const isInView = useInView(sectionRef, { once: true, margin: "-100px" });
+
+  // track current index per digit for smooth rolling
+  const [currentIndices, setCurrentIndices] = useState(
+    counterDigits.map((c) => c.digits.map(() => 0))
+  );
+
+  useEffect(() => {
+    if (!isInView) return;
+
+    const intervals: number[] = [];
+
+    counterDigits.forEach((counter, i) => {
+      counter.digits.forEach((digitString, j) => {
+        const digitValues = digitString.split("");
+        let index = 0;
+
+        const interval = window.setInterval(() => {
+          setCurrentIndices((prev) => {
+            const copy = [...prev];
+            copy[i][j] = index % digitValues.length; // loop continuously
+            return copy;
+          });
+          index++;
+        }, 150 + j * 50); // stagger speed per digit
+
+        intervals.push(interval);
+      });
+    });
+
+    return () => intervals.forEach(clearInterval);
+  }, [isInView]);
+
+  return (
+    <section ref={sectionRef} className="flex flex-col items-center gap-14 px-[100px] py-[150px] w-full">
+      {/* Smooth Text Animation */}
+      <motion.div
+        className="flex flex-col items-center justify-center gap-4 w-full"
+        initial={{ opacity: 0, y: 60 }}
+        animate={isInView ? { opacity: 1, y: 0 } : {}}
+        transition={{ duration: 1.2, ease: "easeOut" }}
+      >
+        <motion.h1
+          className="font-bold text-[#dfe5f9] text-[66px] text-center [font-family:'Outfit',Helvetica] leading-[80px]"
+          initial={{ y: 60, opacity: 0 }}
+          animate={isInView ? { y: 0, opacity: 1 } : {}}
+          transition={{ duration: 1.2, ease: "easeOut" }}
+        >
+          We Exist to Make.<br />
+          <span className="text-[#FFDD00] italic font-playfair">Your Metrics Vroom</span>
+        </motion.h1>
+
+        <motion.p
+          className="max-w-[682px] font-p2 text-[#fffefe99] text-center tracking-[0.5px] leading-[1.5rem]"
+          initial={{ y: 40, opacity: 0 }}
+          animate={isInView ? { y: 0, opacity: 1 } : {}}
+          transition={{ duration: 1.2, ease: "easeOut", delay: 0.3 }}
+        >
+          Everything else is pretty much background noise
+        </motion.p>
+      </motion.div>
+
+      {/* Counter Cards */}
+      <div className="flex items-start justify-center gap-8 w-full">
+        {counterDigits.map((counter, counterIndex) => (
+          <Card
+            key={counterIndex}
+            className="flex-1 rounded-[30px] shadow-[5px_2px_12px_#0000001a,20px_8px_22px_#00000017,45px_19px_29px_#0000000d,80px_34px_35px_#00000003,125px_53px_38px_transparent] bg-[linear-gradient(153deg,rgba(56,69,104,1)_0%,rgba(26,75,145,1)_100%)] border-0"
+          >
+            <CardContent className="flex flex-col items-start gap-2 p-8">
+              <div className="inline-flex items-center">
+                <div className="mt-[-1px] [font-family:'Unbounded',Helvetica] font-medium text-yellow-400 text-[44px] tracking-[0] leading-[52px] whitespace-nowrap">
+                  $
+                </div>
+
+                <div className="inline-flex items-center gap-1">
+                  {counter.digits.map((digitString, digitIndex) => {
+                    const digitValues = digitString.split("");
+                    const currentIndex = currentIndices[counterIndex][digitIndex];
+                    return (
+                      <div key={digitIndex} className="w-9 h-[52px] overflow-hidden relative">
+                        <motion.div
+                          animate={{ y: -currentIndex * digitHeight }}
+                          transition={{ duration: 0.15, ease: "linear" }}
+                          className="flex flex-col absolute top-0 w-9"
+                        >
+                          {digitValues.map((val, idx) => (
+                            <div
+                              key={idx}
+                              className="w-9 h-[52px] flex items-center justify-center [font-family:'Unbounded',Helvetica] font-medium text-yellow-400 text-[44px]"
+                            >
+                              {val}
+                            </div>
+                          ))}
+                        </motion.div>
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+
+              <p className="self-stretch [font-family:'Outfit',Helvetica] font-medium text-dart-contente0e6fa text-base tracking-[0] leading-[19.2px] whitespace-pre-line">
+                {counter.description}
+              </p>
+            </CardContent>
+          </Card>
+        ))}
+      </div>
+    </section>
+  );
+};
