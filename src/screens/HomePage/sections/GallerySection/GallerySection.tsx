@@ -112,7 +112,7 @@ const CardWrapper = ({ item, index }: any) => {
             <div
               className={`flex flex-col items-start bg-app-border rotate-[-15deg] shadow-[0px_0px_80.49px_#072a3f33] absolute w-[589px] gap-[11.71px] p-[14.63px] top-[153px] left-[664px] rounded-[17.56px]`}
             >
-              <div className="relative w-full overflow-hidden h-[316.1px] rounded-[11.71px] [background:url(..//frame-293-3.png)_50%_50%_/_cover]">
+              <div className="relative w-full overflow-hidden h-[316.1px] rounded-[11.71px] [background:url(./public/frame-293-3.png)_50%_50%_/_cover]">
                 <img
                   className={`absolute ${item.imageTop} ${item.imageLeft} w-[593px] h-[448px] rotate-[15deg] object-cover`}
                   alt={`Gallery item ${item.id}`}
