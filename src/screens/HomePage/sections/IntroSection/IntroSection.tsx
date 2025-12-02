@@ -128,7 +128,7 @@ export const IntroSection = (): JSX.Element => {
       {/* 🔥 CENTER CONTENT STAGGERED */}
       <motion.div
         variants={staggerParent}
-        className="flex flex-col w-[1097px] items-center gap-[35px] absolute top-[calc(50%-368px)] left-[calc(50%-549px)]"
+        className="flex flex-col w-[1097px] items-center gap-[18px] lg:gap-[35px] absolute top-[calc(50%-368px)] left-[calc(50%-549px)]"
       >
         <motion.div variants={fadeUp}>
           <img
@@ -140,31 +140,31 @@ export const IntroSection = (): JSX.Element => {
 
         <motion.h1
           variants={fadeUp}
-          className="text-transparent text-6xl text-center leading-[60px]"
+          className="text-transparent text-[24px] md:text-[40px] font-[Outfit] lg:text-6xl text-center leading-0 lg:leading-[60px]"
         >
-          <span className="font-bold text-[#dfe5f9b2] tracking-[-1.08px] leading-[72px]">
+          <span className="font-bold text-[#dfe5f9b2] tracking-[-1.08px] leading-0 lg:leading-[72px]">
             Full-Stack Growth Partner
           </span>
-          <span className="font-bold text-[#dfe5f9] tracking-[-1.08px] leading-[72px]">
+          <span className="font-bold text-[#dfe5f9] tracking-[-1.08px] leading-0 lg:leading-[72px]">
             {" "}
             for <br /> eCom & DTC Brands, Helping <br />
           </span>
-          <span className="font-semibold italic text-[#ffdd00] text-[70px]">
+          <span className="font-semibold italic text-[#ffdd00] text-[24px] md:text-[40px] lg:text-[70px]">
             scale
           </span>
-          <span className="font-semibold italic text-[#dfe5f9] text-[70px]">
+          <span className="font-semibold italic text-[#dfe5f9] text-[24px] lg:text-[70px]">
             {" "}
             to 8
           </span>
           <span className="font-bold italic text-[#dfe5f9] text-xl">–</span>
-          <span className="font-semibold italic text-[#dfe5f9] text-[70px]">
+          <span className="font-semibold italic text-[#dfe5f9] text-[24px] lg:text-[70px]">
             9 figures
           </span>
         </motion.h1>
 
         <motion.p
           variants={fadeUp}
-          className="text-dart-contente0e6fa text-xl text-center leading-[33px]"
+          className="text-dart-contente0e6fa font-[Outfit] text-[16px] md:text-[20px] lg:text-xl text-center w-[330px] md:w-[700px] lg:w-full px-4 lg:px-0  leading-[33px]"
         >
           Paid ads, scroll-stopping creatives, email, landing pages, and proven
           strategy <br />
@@ -173,7 +173,7 @@ export const IntroSection = (): JSX.Element => {
         </motion.p>
 
         <motion.div variants={fadeUp}>
-          <Button className="w-[223px] h-[50px] bg-e-9c-9-8e rounded-lg shadow-[4px_4px_0px_#ffffff] hover:bg-e-9c-9-8e/90">
+          <Button className=" font-[Outfit] w-[223px] h-[50px] bg-e-9c-9-8e rounded-lg shadow-[4px_4px_0px_#ffffff] hover:bg-e-9c-9-8e/90">
             <span className="font-medium text-black text-lg tracking-[-0.90px]">
               Scale Up Call
             </span>
