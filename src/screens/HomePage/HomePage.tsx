@@ -1,4 +1,4 @@
-import React, { useRef } from "react";
+import React, { useRef, useState } from "react";
 import { Button } from "../../components/ui/button";
 import { CallToActionSection } from "./sections/CallToActionSection";
 import { FeaturesSection } from "./sections/FeaturesSection";
@@ -11,20 +11,23 @@ import { PricingSection } from "./sections/PricingSection";
 import { ServicesSection } from "./sections/ServicesSection";
 import { TestimonialsSection } from "./sections/TestimonialsSection";
 import { motion, useInView } from "framer-motion";
+import { CardGrid } from "./sections/card-grid";
 
 
 const navigationLinks = [
   { label: "Home", href: "#" },
   {
     label: "Best Sellers",
-    href: "https://kandyforscale.com/collections/best-sellers",
+    href: "#",
   },
   { label: "Done for you", href: "#" },
   { label: "Case Studies", href: "#" },
   { label: "Creative Portfolio", href: "#" },
 ];
- 
+
 export const HomePage = (): JSX.Element => {
+  const [isMenuOpen, setIsMenuOpen] = useState(false); // Manage menu toggle state
+
   const ref = useRef<HTMLDivElement>(null);
 
   // Check if the element is in view
@@ -59,48 +62,96 @@ export const HomePage = (): JSX.Element => {
 
       <div className="absolute top-[2818px] left-[1012px] w-[615px] h-[665px] rounded-[307.31px/332.56px] rotate-[30deg] blur-[50px] [background:radial-gradient(50%_50%_at_50%_50%,rgba(32,98,186,1)_0%,rgba(33,101,191,0)_100%)] opacity-30" />
 
-      <header className="flex w-[1240px] items-center justify-between absolute top-12 left-[calc(50.00%_-_620px)] z-10">
-        <img className="w-[156px] h-9" alt="Group" src="/group-4-1-3.png" />
+      <header className="flex w-full max-w-[1240px] items-center justify-between absolute top-12 left-[calc(50.00%_-_190px)] md:left-[calc(50.00%_-_374px)]   lg:left-[calc(50.00%_-_510px)] xl:left-[calc(50.00%_-_600px)] z-10 px-10 md:px-10 lg:px-4">
+        <img
+          className="w-[140px] h-auto"
+          alt="Group"
+          src="/group-4-1-3.png"
+        />
 
-        <nav className="inline-flex items-center gap-8 p-2">
+        {/* Desktop Navigation */}
+        <nav className="hidden lg:flex items-center gap-8">
           {navigationLinks.map((link, index) =>
             link.href.startsWith("http") ? (
               <a
                 key={index}
-                className="w-fit [font-family:'Satoshi-Regular',Helvetica] font-normal text-dart-contente0e6fa text-lg tracking-[0] leading-[normal]"
+                className="font-normal text-dart-contente0e6fa text-lg"
                 href={link.href}
-                rel="noopener noreferrer"
                 target="_blank"
+                rel="noopener noreferrer"
               >
                 {link.label}
               </a>
             ) : (
               <div
                 key={index}
-                className="w-fit [font-family:'Satoshi-Regular',Helvetica] font-normal text-dart-contente0e6fa text-lg tracking-[0] leading-[normal] cursor-pointer"
+                className="font-normal text-dart-contente0e6fa lg:[20px] xl:text-lg cursor-pointer"
               >
                 {link.label}
               </div>
-            ),
+            )
           )}
         </nav>
 
+        {/* Desktop CTA */}
         <Button
           variant="outline"
-          className="h-[46px] px-8 py-5 rounded-[32px] border border-solid border-[#dfe5f9] bg-transparent hover:bg-transparent"
+          className="hidden lg:flex h-[46px] px-8 py-5 rounded-[32px] border border-[#dfe5f9] bg-transparent hover:bg-transparent"
         >
-          <span className="[font-family:'Outfit',Helvetica] font-semibold text-dart-contente0e6fa text-lg tracking-[0] leading-[normal]">
+          <span className="font-semibold text-dart-contente0e6fa text-lg">
             Contact Us
           </span>
         </Button>
+
+        {/* Mobile Hamburger */}
+        <button
+          className="flex lg:hidden text-white text-3xl"
+          onClick={() => setIsMenuOpen(!isMenuOpen)}
+        >
+          {isMenuOpen ? "✕" : "☰"}
+        </button>
       </header>
+
+      {/* MOBILE DROPDOWN — RIGHT SIDE PANEL */}
+      {isMenuOpen && (
+        <div className="lg:hidden fixed top-[72px] right-0 w-[70%] h-auto bg-[#0c112a] shadow-xl p-6 z-40 rounded-l-xl border-l border-[#1c274a]">
+          <nav className="flex flex-col items-start gap-6">
+            {navigationLinks.map((link, index) =>
+              link.href.startsWith("http") ? (
+                <a
+                  key={index}
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-white text-lg"
+                >
+                  {link.label}
+                </a>
+              ) : (
+                <div key={index} className="text-white text-lg cursor-pointer">
+                  {link.label}
+                </div>
+              )
+            )}
+
+            <Button
+              variant="outline"
+              className="mt-4 h-[46px] px-6 py-4 rounded-[32px] border border-[#dfe5f9] bg-transparent hover:bg-transparent w-full"
+            >
+              <span className="font-semibold text-dart-contente0e6fa text-base">
+                Contact Us
+              </span>
+            </Button>
+          </nav>
+        </div>
+      )}
 
       <main className="flex flex-col w-[1440px] items-start relative">
         <IntroSection />
 
-        <section className="flex flex-col items-center justify-center gap-12 px-14 relative self-stretch w-full bg-[linear-gradient(180deg,rgba(2,22,57,1)_0%,rgba(22,73,123,1)_50%,rgba(15,34,70,1)_91%,rgba(14,28,59,1)_94%,rgba(12,17,42,1)_100%),linear-gradient(0deg,rgba(255,255,255,1)_0%,rgba(255,255,255,1)_100%)]">
+        <section className="flex flex-col items-center justify-center gap-12 lg:px-14 relative self-stretch w-full bg-[linear-gradient(180deg,rgba(2,22,57,1)_0%,rgba(22,73,123,1)_50%,rgba(15,34,70,1)_91%,rgba(14,28,59,1)_94%,rgba(12,17,42,1)_100%),linear-gradient(0deg,rgba(255,255,255,1)_0%,rgba(255,255,255,1)_100%)]">
           <img
-            className="absolute top-[131px] right-[-49px] w-[269px] h-[327px]"
+            className="absolute bottom-[-39px] right-[806px] md:bottom-[-39px] md:right-[881px]  lg:top-[160px] lg:right-[207px] xl:right-[1px] w-[80px] h-[100px] lg:w-[269px] lg:h-[327px]"
             alt="Element illustration blue"
             src="/3d-illustration-blue-shape-fantastic-shape-simple-geometric-shap.png"
           />
@@ -110,7 +161,7 @@ export const HomePage = (): JSX.Element => {
             <div className="absolute w-[55.56%] h-[55.56%] top-[22.22%] left-[22.22%] bg-x-5e-6277 rounded-[10px]" />
           </div>
 
-          <div className="relative self-stretch w-full h-[73px]" />
+          <div className="relative self-stretch w-full h-[73px] px-20" />
           {/* WRAPPER TO ENABLE STAGGER ON SCROLL */}
           <motion.div
             initial="hidden"
@@ -127,7 +178,7 @@ export const HomePage = (): JSX.Element => {
           >
             {/* SCROLL SLIDE-UP HEADING */}
             <motion.h1
-              className="font-bold text-[#dfe5f9] text-[66px] text-center mb-[50px]"
+              className="font-bold text-[#dfe5f9] text-[24px] lg:text-[66px] text-center mb-[50px]"
               variants={{
                 hidden: { y: 60, opacity: 0 },
                 show: { y: 0, opacity: 1 },
@@ -140,29 +191,27 @@ export const HomePage = (): JSX.Element => {
               Join Brands That{" "}
               <span className="text-[#FFDD00] italic font-playfair">Grow</span>
             </motion.h1>
-
-            {/* SCROLL ZOOM-IN IMAGE */}
-            <motion.img
-              src="/frame-2147224574.svg"
-              alt="Frame"
-              className="relative self-stretch w-full flex-[0_0_auto]"
-              variants={{
-                hidden: { scale: 0.85, opacity: 0 },
-                show: { scale: 1, opacity: 1 },
-              }}
-              transition={{
-                duration: 1.2,
-                ease: "easeOut",
-              }}
-            />
+            <CardGrid />
+            
           </motion.div>
 
 
-          <img
-            className="absolute top-[755px] left-[-1.125rem] w-[201px] h-[244px]"
-            alt="3d illustration"
-            src="/3d-illustration-blue-shape-fantastic-shape-simple-geometric-shap-1.png"
-          />
+        <img
+  className="
+    absolute
+    w-[80px] h-[100px] 
+    top-[227px] right-[552px]
+    md:top-[227px] md:right-[473px]
+    md:w-[100px] md:h-[120px]
+    lg:w-[269px] lg:h-[327px]
+    xl:w-[269px] xl:h-[327px]
+    lg:top-[1099px] lg:right-[973px]
+    xl:top-[743px] xl:right-[1183px]
+  "
+  src="/3d-illustration-blue-shape-fantastic-shape-simple-geometric-shap-1.png"
+  alt="3d illustration"
+/>
+
         </section>
 
         <FeaturesSection />
@@ -189,38 +238,38 @@ export const HomePage = (): JSX.Element => {
       </main>
 
       {/* <div className="flex flex-col w-[672px] items-center gap-4 absolute top-[2832px] left-96"> */}
-        <motion.div
-       ref={ref}
-      className="flex flex-col w-[672px] items-center gap-4 absolute top-[2832px] xl:left-96 2xl:left-[56rem] xl:mb-[100px] 2xl:mb-[50px]"
-      initial={{ opacity: 0, y: 60 }}
-      animate={isInView ? { opacity: 1, y: 0 } : {}}
-      transition={{ duration: 1.2, ease: "easeOut" }}
-    >
-      <motion.h2
-        className="self-stretch [font-family:'Outfit',Helvetica] font-normal text-transparent text-[33px] text-center tracking-[0] leading-[33px]"
-        initial={{ y: 60, opacity: 0 }}
-        animate={isInView ? { y: 0, opacity: 1 } : {}}
+      {/* <motion.div
+        ref={ref}
+        className="flex flex-col w-[672px] items-center gap-4 absolute top-[1000px] xl:left-96 2xl:left-[56rem] "
+        initial={{ opacity: 0, y: 60 }}
+        animate={isInView ? { opacity: 1, y: 0 } : {}}
         transition={{ duration: 1.2, ease: "easeOut" }}
       >
-        <span className="font-bold text-white leading-[0.1px]">Full </span>
-        <span className="[font-family:'Playfair_Display',Helvetica] font-semibold italic text-[#ffdd00] leading-[36.3px]">
-          Circle
-        </span>
-        <span className="font-bold text-white leading-[0.1px]">
-          {" "}
-          Performance
-        </span>
-      </motion.h2>
+        <motion.h2
+          className="self-stretch [font-family:'Outfit',Helvetica] font-normal text-transparent text-[33px] text-center tracking-[0] leading-[33px]"
+          initial={{ y: 60, opacity: 0 }}
+          animate={isInView ? { y: 0, opacity: 1 } : {}}
+          transition={{ duration: 1.2, ease: "easeOut" }}
+        >
+          <span className="font-bold text-white leading-[0.1px]">Full </span>
+          <span className="[font-family:'Playfair_Display',Helvetica] font-semibold italic text-[#ffdd00] leading-[36.3px]">
+            Circle
+          </span>
+          <span className="font-bold text-white leading-[0.1px]">
+            {" "}
+            Performance
+          </span>
+        </motion.h2>
 
-      <motion.p
-        className="self-stretch font-[number:var(--p2-font-weight)] text-[#fffefe99] text-[length:var(--p2-font-size)] text-center leading-[var(--p2-line-height)] font-p2 tracking-[var(--p2-letter-spacing)] [font-style:var(--p2-font-style)]"
-        initial={{ y: 40, opacity: 0 }}
-        animate={isInView ? { y: 0, opacity: 1 } : {}}
-        transition={{ duration: 1.2, ease: "easeOut", delay: 0.3 }}
-      >
-        From creatives to emails.
-      </motion.p>
-    </motion.div>
+        <motion.p
+          className="self-stretch font-[number:var(--p2-font-weight)] text-[#fffefe99] text-[length:var(--p2-font-size)] text-center leading-[var(--p2-line-height)] font-p2 tracking-[var(--p2-letter-spacing)] [font-style:var(--p2-font-style)]"
+          initial={{ y: 40, opacity: 0 }}
+          animate={isInView ? { y: 0, opacity: 1 } : {}}
+          transition={{ duration: 1.2, ease: "easeOut", delay: 0.3 }}
+        >
+          From creatives to emails.
+        </motion.p>
+      </motion.div> */}
       {/* </div> */}
     </div>
   );

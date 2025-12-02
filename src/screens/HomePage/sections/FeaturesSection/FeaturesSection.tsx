@@ -57,7 +57,7 @@ export const FeaturesSection = (): JSX.Element => {
   }, [isInView]);
 
   return (
-    <section ref={sectionRef} className="flex flex-col items-center gap-14 px-[100px] py-[150px] w-full">
+    <section ref={sectionRef} className="flex flex-col items-center gap-14  py-[20px] lg:py-[150px] w-full px-6">
       {/* Smooth Text Animation */}
       <motion.div
         className="flex flex-col items-center justify-center gap-4 w-full"
@@ -66,7 +66,7 @@ export const FeaturesSection = (): JSX.Element => {
         transition={{ duration: 1.2, ease: "easeOut" }}
       >
         <motion.h1
-          className="font-bold text-[#dfe5f9] text-[66px] text-center [font-family:'Outfit',Helvetica] leading-[80px]"
+          className="font-bold text-[#dfe5f9] text-[24px] lg:text-[66px] text-center [font-family:'Outfit',Helvetica] leading-0 lg:leading-[80px]"
           initial={{ y: 60, opacity: 0 }}
           animate={isInView ? { y: 0, opacity: 1 } : {}}
           transition={{ duration: 1.2, ease: "easeOut" }}
@@ -76,7 +76,7 @@ export const FeaturesSection = (): JSX.Element => {
         </motion.h1>
 
         <motion.p
-          className="max-w-[682px] font-p2 text-[#fffefe99] text-center tracking-[0.5px] leading-[1.5rem]"
+          className="max-w-[314px] lg:max-w-[682px] text-[14px] lg:font-p2  text-[#fffefe99] text-center tracking-[0.5px] leading-0 lg:leading-[1.5rem]"
           initial={{ y: 40, opacity: 0 }}
           animate={isInView ? { y: 0, opacity: 1 } : {}}
           transition={{ duration: 1.2, ease: "easeOut", delay: 0.3 }}
@@ -86,15 +86,15 @@ export const FeaturesSection = (): JSX.Element => {
       </motion.div>
 
       {/* Counter Cards */}
-      <div className="flex items-start justify-center gap-8 w-full">
+      <div className="flex flex-col lg:flex-row items-center lg:items-start justify-center gap-8 w-full ">
         {counterDigits.map((counter, counterIndex) => (
           <Card
             key={counterIndex}
             className="flex-1 rounded-[30px] shadow-[5px_2px_12px_#0000001a,20px_8px_22px_#00000017,45px_19px_29px_#0000000d,80px_34px_35px_#00000003,125px_53px_38px_transparent] bg-[linear-gradient(153deg,rgba(56,69,104,1)_0%,rgba(26,75,145,1)_100%)] border-0"
           >
-            <CardContent className="flex flex-col items-start gap-2 p-8">
+            <CardContent className="flex flex-col items-start gap-2 p-4 lg:p-8">
               <div className="inline-flex items-center">
-                <div className="mt-[-1px] [font-family:'Unbounded',Helvetica] font-medium text-yellow-400 text-[44px] tracking-[0] leading-[52px] whitespace-nowrap">
+                <div className="mt-[-1px] [font-family:'Unbounded',Helvetica] font-medium text-yellow-400 text-[25px] lg:text-[44px] tracking-[0] leading-[52px] whitespace-nowrap">
                   $
                 </div>
 
@@ -112,7 +112,7 @@ export const FeaturesSection = (): JSX.Element => {
                           {digitValues.map((val, idx) => (
                             <div
                               key={idx}
-                              className="w-9 h-[52px] flex items-center justify-center [font-family:'Unbounded',Helvetica] font-medium text-yellow-400 text-[44px]"
+                              className="w-9 h-[52px] flex items-center justify-center [font-family:'Unbounded',Helvetica] font-medium text-yellow-400 text-[25px] lg:text-[44px]"
                             >
                               {val}
                             </div>
@@ -124,7 +124,7 @@ export const FeaturesSection = (): JSX.Element => {
                 </div>
               </div>
 
-              <p className="self-stretch [font-family:'Outfit',Helvetica] font-medium text-dart-contente0e6fa text-base tracking-[0] leading-[19.2px] whitespace-pre-line">
+              <p className="self-stretch [font-family:'Outfit',Helvetica] font-medium text-dart-contente0e6fa text-[16px] lg:text-base tracking-[0] leading-[19.2px] whitespace-pre-line">
                 {counter.description}
               </p>
             </CardContent>

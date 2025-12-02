@@ -39,7 +39,7 @@ const heroImages = [
 ];
 
 export const HeroSection = (): JSX.Element => {
-   const ref = useRef<HTMLDivElement>(null);
+  const ref = useRef<HTMLDivElement>(null);
   const controls = useAnimation();
   const isInView = useInView(ref, { once: true, margin: "-100px 0px" });
 
@@ -47,32 +47,38 @@ export const HeroSection = (): JSX.Element => {
     if (isInView) controls.start({ opacity: 1, y: 0 });
     else controls.start({ opacity: 0, y: 20 });
   }, [isInView, controls]);
-  return (
-    <section className="flex flex-col w-full items-center gap-12 px-0 py-[150px] relative">
-      {/* Heading */}
-      <div ref={ref} className="flex flex-col w-full max-w-[926px] items-center justify-center gap-4 relative text-center">
-      <motion.h1
-        initial={{ opacity: 0, y: 20 }}
-        animate={controls}
-        transition={{ duration: 0.8 }}
-        className="text-[66px] font-bold text-[#c4c7d9] leading-[72.6px]"
-      >
-        No Magic, Only Data and Processes That{" "}
-        <span className="font-semibold italic text-[#ffdd00]">Scaled</span> Brands Like Yours
-      </motion.h1>
 
-      <motion.p
-        initial={{ opacity: 0, y: 20 }}
-        animate={controls}
-        transition={{ duration: 0.8, delay: 0.2 }}
-        className="text-center text-[#fffefe99] max-w-[682px]"
-      >
-        Managing tens of millions of dollars of adspend lets us minimize your risks and develop unbeatable processes.
-      </motion.p>
-    </div>
+  return (
+    <section className="flex flex-col w-full items-center gap-8 sm:gap-10 md:gap-12 px-6 sm:px-6 md:px-8 py-16 sm:py-20 md:py-[150px] relative">
+      {/* Heading */}
+      <div ref={ref} className="flex flex-col w-full max-w-[340px] sm:max-w-[600px] md:max-w-[800px] lg:max-w-[926px] items-center justify-center gap-3 sm:gap-4 relative text-center">
+        <motion.h1
+          initial={{ opacity: 0, y: 20 }}
+          animate={controls}
+          transition={{ duration: 0.8 }}
+          className="text-[32px] sm:text-[42px] md:text-[54px] lg:text-[66px] font-bold text-[#c4c7d9] leading-[36px] sm:leading-[48px] md:leading-[60px] lg:leading-[72.6px]"
+          style={{ fontFamily: "'Outfit', Helvetica" }}
+        >
+          No Magic, Only Data and Processes That{" "}
+          <span className="font-semibold italic text-[#ffdd00]" style={{ fontFamily: "'Playfair Display', Helvetica" }}>
+            Scaled
+          </span>{" "}
+          Brands Like Yours
+        </motion.h1>
+
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          animate={controls}
+          transition={{ duration: 0.8, delay: 0.2 }}
+          className="text-center text-[#fffefe99] text-[14px] sm:text-[16px] md:text-[18px] lg:text-[20px] leading-[20px] sm:leading-[24px] md:leading-[26px] lg:leading-[28px] max-w-[320px] sm:max-w-[500px] md:max-w-[600px] lg:max-w-[682px]"
+          style={{ fontFamily: "'Outfit', Helvetica" }}
+        >
+          Managing tens of millions of dollars of adspend lets us minimize your risks and develop unbeatable processes.
+        </motion.p>
+      </div>
 
       {/* Images + Cards */}
-      <div className="flex items-center justify-center relative self-stretch w-full gap-4 px-4">
+      <div className="flex flex-col md:flex-col lg:flex-col xl:flex-row  items-center justify-center relative w-full gap-6 sm:gap-8 md:gap-4 lg:gap-6">
         {heroImages.map((image, index) => (
           <AnimatedHeroCard
             key={`hero-item-${index}`}
@@ -104,27 +110,27 @@ const AnimatedHeroCard = ({ image, card }: { image: any; card: any }) => {
       animate={controls}
       initial={{ opacity: 0, y: 50 }}
       transition={{ duration: 0.8 }}
-      className="relative w-[392px] h-[608px] flex-shrink-0"
+      className="relative w-full max-w-[340px] sm:max-w-[380px] md:max-w-[320px] lg:max-w-[392px] h-[500px] sm:h-[560px] md:h-[580px] lg:h-[608px] flex-shrink-0"
     >
       <img
-        className="w-full h-full object-cover rounded-[20px]"
+        className="w-full h-full object-cover rounded-[16px] sm:rounded-[18px] md:rounded-[20px]"
         alt={image.alt}
         src={image.src}
       />
 
       {/* Card overlay */}
-      <div className="w-[392px] h-[174px] justify-center gap-2.5 pt-[60px] pb-6 px-6 bg-[#dfe5f91a] rounded-[30px] shadow-[6px_9px_24px_#0809161a,23px_36px_43px_#08091617,51px_82px_58px_#0809160d,91px_145px_69px_#08091603,142px_227px_75px_transparent,inset_-4px_17px_69px_#ffffff40] backdrop-blur-[11px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(11px)_brightness(100%)] flex items-start absolute bottom-[30px] left-0">
-        <p className="flex-1 mt-[-1.00px] font-medium text-dart-contente0e6fa text-base leading-6 relative [font-family:'Outfit',Helvetica] tracking-[0]">
+      <div className="w-full h-auto min-h-[140px] sm:min-h-[160px] md:min-h-[174px] justify-center gap-2 sm:gap-2.5 pt-[50px] sm:pt-[55px] md:pt-[60px] pb-5 sm:pb-6 px-5 sm:px-6 bg-[#dfe5f91a] rounded-[24px] sm:rounded-[28px] md:rounded-[30px] shadow-[6px_9px_24px_#0809161a,23px_36px_43px_#08091617,51px_82px_58px_#0809160d,91px_145px_69px_#08091603,142px_227px_75px_transparent,inset_-4px_17px_69px_#ffffff40] backdrop-blur-[11px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(11px)_brightness(100%)] flex items-start absolute bottom-[20px] sm:bottom-[25px] md:bottom-[30px] left-0">
+        <p className="flex-1 mt-[-1.00px] font-medium text-[#e0e6fa] text-[13px] sm:text-[14px] md:text-[15px] lg:text-base leading-[18px] sm:leading-[20px] md:leading-[22px] lg:leading-6 relative tracking-[0]" style={{ fontFamily: "'Outfit', Helvetica" }}>
           {card.description}
         </p>
 
-        <div className="flex w-[342px] items-center gap-4 p-4 absolute top-[-34px] left-[calc(50%_-_171px)] bg-[#effb81] rounded-[20px]">
-          <div className="flex flex-col w-9 h-9 items-center justify-center gap-2.5 p-2.5 relative bg-black rounded-[5655px] shadow-[0px_1px_2px_#0000001a,0px_3px_3px_#00000017,1px_7px_4px_#0000000d,2px_12px_5px_#00000003,3px_20px_6px_transparent]">
-            <span className="relative self-stretch mt-[-7.00px] mb-[-5.00px] font-h4-CARD text-dart-contente0e6fa text-[length:var(--h4-CARD-font-size)] text-center">
+        <div className="flex w-[calc(100%_-_32px)] sm:w-[calc(100%_-_40px)] items-center gap-3 sm:gap-4 p-3 sm:p-4 absolute top-[-28px] sm:top-[-32px] md:top-[-34px] left-[50%] translate-x-[-50%] bg-[#effb81] rounded-[16px] sm:rounded-[18px] md:rounded-[20px]">
+          <div className="flex flex-col w-8 h-8 sm:w-9 sm:h-9 items-center justify-center gap-2.5 p-2 sm:p-2.5 relative bg-black rounded-full shadow-[0px_1px_2px_#0000001a,0px_3px_3px_#00000017,1px_7px_4px_#0000000d,2px_12px_5px_#00000003,3px_20px_6px_transparent]">
+            <span className="relative self-stretch mt-[-6.00px] mb-[-4.00px] sm:mt-[-7.00px] sm:mb-[-5.00px] font-bold text-[#e0e6fa] text-[16px] sm:text-[18px] md:text-[20px] text-center" style={{ fontFamily: "'Outfit', Helvetica" }}>
               {card.number}
             </span>
           </div>
-          <h4 className="relative w-fit font-h4-CARD text-headings text-[length:var(--h4-CARD-font-size)] text-center whitespace-nowrap">
+          <h4 className="relative flex-1 font-bold text-[#0d0f1c] text-[16px] sm:text-[18px] md:text-[20px] lg:text-[22px] text-left whitespace-nowrap" style={{ fontFamily: "'Outfit', Helvetica" }}>
             {card.title}
           </h4>
         </div>
@@ -132,3 +138,5 @@ const AnimatedHeroCard = ({ image, card }: { image: any; card: any }) => {
     </motion.div>
   );
 };
+
+export default HeroSection;

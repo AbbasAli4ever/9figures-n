@@ -26,42 +26,85 @@ export const NavigationSection = (): JSX.Element => {
                 initial={{ opacity: 0, y: 20 }}
                 animate={controls}
                 transition={{ duration: 0.8 }}
-                className="text-[66px] font-bold text-[#c4c7d9] leading-[72.6px] font-[Outfit]"
+                className="text-[22px] lg:text-[66px] font-bold text-[#c4c7d9] leading-0 lg:leading-[72.6px] font-[Outfit]  "
               >
                 Having a Full-Stack<br />
                 <span className="font-semibold italic text-[#ffdd00] font-playfair">Creative</span>  Team.. Without Any of  <br />
-                <span className="text-[66px] font-bold text-[#c4c7d9] leading-[72.6px]">the Downsides, just imagine</span>
+                <span className="text-[22px] lg:text-[66px] font-bold text-[#c4c7d9] leading-0 lg:leading-[72.6px]">the Downsides, just imagine</span>
               </motion.h1>
         <div className="flex flex-col items-center gap-4 w-full" />
       </div>
 
-      <div className="grid grid-cols-3 gap-8 w-full">
+      <div className="grid grid-col-1 lg:grid-cols-3 gap-0 lg:gap-8 w-full">
         <div className="flex flex-col gap-8">
-          <Card className="rounded-[30px] border-0 bg-transparent shadow-none">
-            <CardContent className="flex flex-col gap-4 p-0">
-              <div className="flex flex-col gap-4">
-                <h2 className="font-h4-CARD font-[number:var(--h4-CARD-font-weight)] text-dart-contentc5c8da text-[length:var(--h4-CARD-font-size)] tracking-[var(--h4-CARD-letter-spacing)] leading-[var(--h4-CARD-line-height)] [font-style:var(--h4-CARD-font-style)]">
-                  Videos, Designs, Copy.Zero time from you, all the results from
-                  us.
-                </h2>
+         <Card
+  className="
+    rounded-[30px] border-0 bg-transparent shadow-none
+    w-full
+    max-w-[360px] sm:max-w-[420px] md:max-w-[480px] lg:max-w-[520px]
+    min-h-[179px]
+  "
+>
+  <CardContent
+    className="
+      flex flex-col gap-4
+      p-4 sm:p-5 md:p-6
+    "
+  >
+    <div className="flex flex-col gap-3 sm:gap-4">
+      <h2
+        className="
+          font-h4-CARD font-[number:var(--h4-CARD-font-weight)]
+          text-dart-contentc5c8da
+          text-[length:var(--h4-CARD-font-size)]
+          tracking-[var(--h4-CARD-letter-spacing)]
+          leading-[var(--h4-CARD-line-height)]
+          [font-style:var(--h4-CARD-font-style)]
+          text-balance
+        "
+      >
+        Videos, Designs, Copy. Zero time from you, all the results from us.
+      </h2>
 
-                <p className="font-p3 font-[number:var(--p3-font-weight)] text-dart-contentc5c8da text-[length:var(--p3-font-size)] tracking-[var(--p3-letter-spacing)] leading-[var(--p3-line-height)] [font-style:var(--p3-font-style)]">
-                  NineFigures test creatives, analyze performance, generate
-                  ideas, write scripts, source talent, secure locations, shoot,
-                  edit everything bundled into one streamlined creative engine.
-                </p>
-              </div>
+      <p
+        className="
+          font-p3 font-[number:var(--p3-font-weight)]
+          text-dart-contentc5c8da
+          text-[length:var(--p3-font-size)]
+          tracking-[var(--p3-letter-spacing)]
+          leading-[var(--p3-line-height)]
+          [font-style:var(--p3-font-style)]
+        "
+      >
+        NineFigures test creatives, analyze performance, generate ideas,
+        write scripts, source talent, secure locations, shoot, edit—
+        everything bundled into one streamlined creative engine.
+      </p>
+    </div>
 
-              <Button className="w-[226.41px] h-[50.77px] bg-e-9c-9-8e rounded-[8.12px] shadow-[4.06px_4.06px_0px_#ffffff] hover:bg-e-9c-9-8e/90 border-0">
-                <div className="flex items-center gap-[12.18px]">
-                  <span className="text-[18.3px] tracking-[-0.91px] [font-family:'Figtree',Helvetica] font-medium text-black leading-[normal]">
-                    Scale Up Call
-                  </span>
-                  <ArrowUpRightIcon className="w-[20.31px] h-[20.31px] text-black" />
-                </div>
-              </Button>
-            </CardContent>
-          </Card>
+    <Button
+      className="
+        mt-1
+        w-full sm:w-[226.41px]
+        h-[50.77px]
+        bg-e-9c-9-8e
+        rounded-[8.12px]
+        shadow-[4.06px_4.06px_0px_#ffffff]
+        hover:bg-e-9c-9-8e/90
+        border-0
+        sm:self-start
+      "
+    >
+      <div className="flex items-center justify-center sm:justify-start gap-[12.18px]">
+        <span className="text-[16px] md:text-[18.3px] tracking-[-0.91px] [font-family:'Figtree',Helvetica] font-medium text-black leading-[normal]">
+          Scale Up Call
+        </span>
+        <ArrowUpRightIcon className="w-[18px] h-[18px] md:w-[20.31px] md:h-[20.31px] text-black" />
+      </div>
+    </Button>
+  </CardContent>
+</Card>
+
 
           <Card className="h-[179px] rounded-[30px] border-0 shadow-[5px_2px_12px_#0000001a,20px_8px_22px_#00000017,45px_19px_29px_#0000000d,80px_34px_35px_#00000003,125px_53px_38px_transparent] bg-[linear-gradient(153deg,rgba(56,69,104,1)_0%,rgba(26,75,145,1)_100%)]">
             <CardContent className="flex items-center justify-between p-8 h-full">
@@ -86,7 +129,7 @@ export const NavigationSection = (): JSX.Element => {
 
         <div className="flex">
          <video
-    className="w-full h-[444px] rounded-[30px] object-cover"
+    className="w-full h-[444px] rounded-[30px] object-scale-down lg:object-cover"
     src="/girl.mp4"      // replace with actual video file
     autoPlay
     loop
