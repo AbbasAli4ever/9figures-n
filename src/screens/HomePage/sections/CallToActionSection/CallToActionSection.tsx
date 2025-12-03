@@ -25,7 +25,7 @@ export const CallToActionSection = (): JSX.Element => {
       ref={ref}
       className="flex flex-col w-full items-center gap-12 px-[100px] py-[150px] relative"
     >
-      <div className="flex flex-col items-center px-[203px] py-16 relative self-stretch w-full bg-headings rounded-[32px] overflow-hidden border-[none] before:content-[''] before:absolute before:inset-0 before:p-px before:rounded-[32px] before:[background:linear-gradient(160deg,rgba(255,255,255,1)_0%,rgba(153,153,153,0)_100%)] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none">
+      <div className="flex flex-col items-center  px-[203px] py-16 relative self-stretch w-[330px] md:w-[600px]  lg:w-full bg-headings rounded-[32px] overflow-hidden border-[none] before:content-[''] before:absolute before:inset-0 before:p-px before:rounded-[32px] before:[background:linear-gradient(160deg,rgba(255,255,255,1)_0%,rgba(153,153,153,0)_100%)] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none">
         <div className="absolute top-[533px] left-[calc(50%_-_720px)] w-[1440px] h-[1457px]">
           <div className="absolute top-0 left-[calc(50%_-_720px)] w-[1440px] h-[1457px] flex justify-center opacity-20">
             <img
@@ -38,9 +38,9 @@ export const CallToActionSection = (): JSX.Element => {
           <div className="absolute top-14 left-[calc(50%_-_510px)] w-[1019px] h-[1019px] opacity-20 bg-[url(/2.svg)] bg-[100%_100%]" />
         </div>
 
-        <div className="flex flex-col w-[611px] items-center justify-center gap-8 relative z-10">
-          <div className="flex flex-col items-center justify-center gap-8 relative self-stretch w-full">
-            <h2 className="w-[612px] mt-[-1px] ml-[-0.5px] mr-[-0.5px] [font-family:'Outfit',Helvetica] font-bold text-dart-contente0e6fa text-[66px] text-center tracking-[-0.66px] leading-[72.6px]">
+        <div className="flex flex-col w-[611px] items-center justify-center gap-4 lg:gap-8 relative z-10">
+          <div className="flex flex-col items-center justify-center gap-4 lg:gap-8 relative self-stretch w-full">
+            <h2 className=" w-[300px] lg:w-[612px] mt-[-1px] ml-[-0.5px] mr-[-0.5px] [font-family:'Outfit',Helvetica] font-bold text-dart-contente0e6fa text-[20px] lg:text-[66px] text-center tracking-[-0.66px] leading-0 lg:leading-[72.6px]">
               <span className="text-[#dfe5f9] tracking-[-0.44px]">
                 Ready to Build a{" "}
               </span>
@@ -50,7 +50,7 @@ export const CallToActionSection = (): JSX.Element => {
               <span className="text-[#dfe5f9] tracking-[-0.44px]"> Brand?</span>
             </h2>
 
-            <p className="self-stretch [font-family:'Outfit',Helvetica] font-normal text-dart-contentc5c8da text-xl text-center tracking-[-1.00px] leading-[29.8px]">
+            <p className="self-stretch [font-family:'Outfit',Helvetica] font-normal text-dart-contentc5c8da text-[16px] lg:text-xl text-center tracking-[-1.00px] leading-[29.8px]">
               Stop scaling with fragmented services.
               <br /> Start scaling with one unified growth engine.
             </p>
@@ -59,7 +59,7 @@ export const CallToActionSection = (): JSX.Element => {
           {/* Animated Buttons */}
           <motion.div
           ref={ref}
-            className="flex flex-row gap-4 mt-8"
+            className="flex flex-col lg:flex-row gap-4 mt-8"
             initial="hidden"
             animate={controls}
             variants={buttonVariants}

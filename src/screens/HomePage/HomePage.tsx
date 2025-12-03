@@ -62,7 +62,7 @@ export const HomePage = (): JSX.Element => {
 
       <div className="absolute top-[2818px] left-[1012px] w-[615px] h-[665px] rounded-[307.31px/332.56px] rotate-[30deg] blur-[50px] [background:radial-gradient(50%_50%_at_50%_50%,rgba(32,98,186,1)_0%,rgba(33,101,191,0)_100%)] opacity-30" />
 
-      <header className="flex w-full max-w-[1240px] items-center justify-between absolute top-12 left-[calc(50.00%_-_190px)] md:left-[calc(50.00%_-_374px)]   lg:left-[calc(50.00%_-_510px)] xl:left-[calc(50.00%_-_600px)] z-10 px-10 md:px-10 lg:px-4">
+      <header className="flex w-full max-w-[1240px] items-center justify-between absolute top-12 left-[calc(50.00%_-_169px)] md:left-[calc(50.00%_-_374px)]   lg:left-[calc(50.00%_-_510px)] xl:left-[calc(50.00%_-_600px)] z-10 pr-4 pl-6 md:px-10 lg:px-4">
         <img
           className="w-[140px] h-auto"
           alt="Group"
