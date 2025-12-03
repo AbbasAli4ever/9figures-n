@@ -43,7 +43,7 @@ export const IntroSection = (): JSX.Element => {
       offsetX: -350,
       rotate: -45,
       opacity: 1,
-      imageClassName: "top-[-21px] left-[-7px] w-[243px] h-[291px] rotate-45",
+      imageClassName: "hidden lg:block top-[-21px] left-[-7px] w-[243px] h-[291px] rotate-45",
       imageSrc: "/image-55-1.png",
     },
   ];
@@ -92,7 +92,7 @@ export const IntroSection = (): JSX.Element => {
 
       {/* BACKGROUND MASK */}
       <img
-        className="absolute left-[calc(50%-720px)] bottom-0 w-[1440px] h-[1024px]"
+        className="absolute left-[calc(50%-385px)] lg:left-[calc(50%-720px)] bottom-0 w-[1440px] h-[1024px]"
         alt="Mask group"
         src="/mask-group.png"
       />
