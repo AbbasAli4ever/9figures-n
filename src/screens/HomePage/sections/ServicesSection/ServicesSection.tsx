@@ -36,8 +36,8 @@ const testimonialData = [
 
 export const ServicesSection = (): JSX.Element => {
   return (
-    <section className="flex items-start gap-8 px-[100px] py-[150px] w-full">
-      <Card className="flex flex-col h-[475px] items-start gap-[100px] p-6 flex-1 rounded-[30px] border border-solid border-[#374467] bg-transparent">
+    <section className="flex  flex-col xl:flex-row items-center gap-8 px-[100px] py-[150px] w-full">
+      <Card className="flex flex-col w-[330px] xl:w-full h-[475px] items-start gap-[100px] p-6 flex-1 rounded-[30px] border border-solid border-[#374467] bg-transparent">
         <CardContent className="p-0 w-full h-full flex flex-col gap-[100px]">
           <img className="w-[156px] h-9" alt="Group" src="/group-4-1-1.png" />
 
@@ -56,7 +56,7 @@ export const ServicesSection = (): JSX.Element => {
       {testimonialData.map((testimonial, index) => (
         <Card
           key={index}
-          className="flex flex-col h-[475px] items-start justify-between p-6 flex-1 bg-headings rounded-[30px] border-0"
+          className="flex flex-col w-[330px] xl:w-full h-[475px] items-start justify-between p-6 flex-1 bg-headings rounded-[30px] border-0"
         >
           <CardContent className="p-0 w-full flex flex-col gap-6">
             <img

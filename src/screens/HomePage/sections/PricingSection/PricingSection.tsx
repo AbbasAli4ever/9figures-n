@@ -87,10 +87,10 @@ export const PricingSection = (): JSX.Element => {
           variants={headingVariant}
           className="font-normal text-transparent text-[32px] lg:text-[66px] text-center tracking-[0] leading-[1.1] lg:leading-[72.6px]"
         >
-          <span className="font-[Playfair_Display] font-semibold italic text-[#ffdd00]">
+          <span className="font-[Playfair_Display] font-medium italic text-[#ffdd00]">
             Success
           </span>
-          <span className="font-[Outfit] font-bold text-white"> Stories</span>
+          <span className="font-[Outfit] font-medium text-white"> Stories</span>
         </motion.h2>
         <motion.p
           variants={headingVariant}
@@ -101,7 +101,7 @@ export const PricingSection = (): JSX.Element => {
       </motion.div>
 
       {/* Cards */}
-      <div className="flex flex-col lg:flex-row w-full max-w-[1240px] items-stretch gap-6 lg:gap-8 px-4 lg:px-0">
+      <div className="flex flex-col xl:flex-row w-full max-w-[1240px] items-stretch gap-6 lg:gap-8 px-4 lg:px-0">
         {successStories.map((story, index) => (
           <motion.div
             key={index}
@@ -109,63 +109,118 @@ export const PricingSection = (): JSX.Element => {
             initial="hidden"
             animate={controls}
             variants={cardVariant}
-            className="flex flex-col items-start gap-3 lg:gap-4 flex-1 w-full"
+            className="flex flex-col items-center gap-3 lg:gap-4 flex-1 w-full"
           >
             {story.imagePosition === "top" && (
               <img
-                className={`w-full h-[350px] lg:h-[500px] ${story.imageRounded} object-scale-down lg:object-cover`}
+                className={`w-full h-[350px] lg:h-[500px] ${story.imageRounded} object-scale-down xl:object-cover`}
                 alt="Success story"
                 src={story.imageSrc}
               />
             )}
 
             <Card
-  className={`${story.cardBg} ${story.cardRounded} border-0 w-full shadow-none min-h-[180px] lg:min-h-[200px]`}
->
-  <CardContent className="flex flex-col items-start justify-between gap-3 sm:gap-4 lg:gap-4 p-4 sm:p-5 lg:p-6 h-full">
-    {story.imagePosition === "bottom" && (
-      <>
-        <p
-          className={`text-[14px] sm:text-[16px] md:text-[18px] lg:text-[20px] font-medium ${story.textColor} leading-[1.5] w-full`}
-        >
-          {story.text}
-        </p>
-        <div
-          className={`inline-flex flex-col h-9 sm:h-10 lg:h-12 items-center justify-center gap-2.5 px-3 sm:px-4 lg:px-5 py-0 ${story.logoBg} rounded-[20px_0px_20px_0px] sm:rounded-[25px_0px_25px_0px] lg:rounded-[30px_0px_30px_0px]`}
-        >
-          <img
-            className={`${story.logoWidth} ${story.logoHeight} object-contain`}
-            alt="Brand logo"
-            src={story.logoSrc}
-          />
-        </div>
-      </>
-    )}
+              className={`
+    ${story.cardBg} ${story.cardRounded}
+    border-0 shadow-none 
+    w-[300px] 
+    xl:w-full max-w-full overflow-visible
+    min-h-[160px] sm:min-h-[180px] lg:min-h-[200px]
+  `}
+            >
+              <CardContent
+                className="
+      flex flex-col  justify-between
+      gap-3 md:gap-4 lg:gap-4
+      p-4 sm:p-4 md:p-5 lg:p-6
+      h-full
+    "
+              >
+                {story.imagePosition === "bottom" && (
+                  <>
+                    <p
+                      className={`
+            text-sm sm:text-base md:text-[18px] lg:text-[20px]
+            font-medium
+            ${story.textColor}
+            leading-[1.5]
+            w-full break-words
+            text-start sm:text-left
+          `}
+                    >
+                      {story.text}
+                    </p>
 
-    {story.imagePosition === "top" && (
-      <>
-        <div
-          className={`inline-flex flex-col h-9 sm:h-10 lg:h-12 items-center justify-center gap-2.5 px-3 sm:px-4 lg:px-5 py-0 ${story.logoBg} rounded-[20px_0px_20px_0px] sm:rounded-[25px_0px_25px_0px] lg:rounded-[30px_0px_30px_0px]`}
-        >
-          <img
-            className={`${story.logoWidth} ${story.logoHeight} object-contain`}
-            alt="Brand logo"
-            src={story.logoSrc}
-          />
-        </div>
-        <p
-          className={`text-[14px] sm:text-[16px] md:text-[18px] lg:text-[20px] font-medium ${story.textColor} leading-[1.5] w-full`}
-        >
-          {story.text}
-        </p>
-      </>
-    )}
-  </CardContent>
-</Card>
+                    <div
+                      className={`
+            inline-flex flex-col
+            h-9 sm:h-10 lg:h-12
+            items-center justify-center
+            gap-2.5
+            px-3 sm:px-4 lg:px-5
+            py-0
+            ${story.logoBg}
+            rounded-[20px_0px_20px_0px]
+            sm:rounded-[25px_0px_25px_0px]
+            lg:rounded-[30px_0px_30px_0px]
+            self-center sm:self-start
+          `}
+                    >
+                      <img
+                        className={`${story.logoWidth} ${story.logoHeight}  object-contain`}
+                        alt="Brand logo"
+                        src={story.logoSrc}
+                      />
+                    </div>
+                  </>
+                )}
+
+                {story.imagePosition === "top" && (
+                  <>
+                    <div
+                      className={`
+            inline-flex flex-col
+            h-9 sm:h-10 lg:h-12
+            items-center justify-center
+            gap-2.5
+            px-3 sm:px-4 lg:px-5
+            py-0
+            ${story.logoBg}
+            rounded-[20px_0px_20px_0px]
+            sm:rounded-[25px_0px_25px_0px]
+            lg:rounded-[30px_0px_30px_0px]
+            self-center sm:self-start
+          `}
+                    >
+                      <img
+                        className={`${story.logoWidth} ${story.logoHeight} object-scale-down xl:object-contain`}
+                        alt="Brand logo"
+                        src={story.logoSrc}
+                      />
+                    </div>
+
+                    <p
+                      className={`
+            text-sm  md:text-[18px] lg:text-[20px]
+            font-medium
+            ${story.textColor}
+            leading-[1.5]
+            w-full break-words
+            text-center sm:text-left
+          `}
+                    >
+                      {story.text}
+                    </p>
+                  </>
+                )}
+              </CardContent>
+            </Card>
+
+
 
             {story.imagePosition === "bottom" && (
               <img
-                className={`w-full h-[350px] lg:h-[500px] ${story.imageRounded} object-scale-down lg:object-cover`}
+                className={`w-full h-[350px] lg:h-[500px] ${story.imageRounded} object-scale-down xl:object-cover`}
                 alt="Success story"
                 src={story.imageSrc}
               />

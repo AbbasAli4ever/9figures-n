@@ -22,15 +22,15 @@ export const FooterSection = (): JSX.Element => {
     <footer className="relative w-full bg-[#0c112a] overflow-hidden">
       <div className="relative z-10 max-w-[1280px] mx-auto px-5 lg:px-20">
         <div className="pt-[150px] pb-[98px]">
-          <div className="flex flex-col lg:flex-row items-start justify-between gap-12 lg:gap-24">
+          <div className="flex flex-col xl:flex-row items-center md:items-start justify-between gap-12 lg:gap-24 ml-0 md:ml-8">
             <div className="flex flex-col items-start gap-6 max-w-[641px]">
               <img
-                className="w-[238px] h-[55px]"
+                className="w-[104px] h-[24px]  lg:w-[238px] lg:h-[55px]"
                 alt="9Figures Logo"
                 src="/group-4-1-2.png"
               />
 
-              <p className="[font-family:'Outfit',Helvetica] text-[32px] leading-[48px] tracking-[0]">
+              <p className="[font-family:'Outfit',Helvetica] text-[16px] lg:text-[32px] leading-0 lg:leading-[48px] tracking-[0] w-[300px] lg:w-full">
                 <span className="font-light text-white">
                   Scale Beyond Seven &amp; Eight Figures.Build The&nbsp;&nbsp;
                 </span>
@@ -41,7 +41,7 @@ export const FooterSection = (): JSX.Element => {
               </p>
             </div>
 
-            <div className="flex flex-col sm:flex-row items-start gap-12 sm:gap-24">
+            <div className="flex flex-row items-start gap-12 sm:gap-24">
               <nav className="flex flex-col items-start gap-6">
                 <h3 className="[font-family:'Outfit',Helvetica] font-medium text-white text-xl tracking-[0] leading-[24.0px]">
                   Company
