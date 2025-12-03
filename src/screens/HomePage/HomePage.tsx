@@ -151,7 +151,7 @@ export const HomePage = (): JSX.Element => {
 
         <section className="flex flex-col items-center justify-center gap-12 lg:px-14 relative self-stretch w-full bg-[linear-gradient(180deg,rgba(2,22,57,1)_0%,rgba(22,73,123,1)_50%,rgba(15,34,70,1)_91%,rgba(14,28,59,1)_94%,rgba(12,17,42,1)_100%),linear-gradient(0deg,rgba(255,255,255,1)_0%,rgba(255,255,255,1)_100%)]">
           <img
-            className="absolute bottom-[-39px] right-[806px] md:bottom-[-39px] md:right-[881px]  lg:top-[160px] lg:right-[207px] xl:right-[1px] w-[80px] h-[100px] lg:w-[269px] lg:h-[327px]"
+            className="absolute bottom-[-39px] right-[395px] md:bottom-[-39px] md:right-[559px]  lg:top-[160px] lg:right-[122px] xl:right-[1px] w-[80px] h-[100px] lg:w-[269px] lg:h-[327px]"
             alt="Element illustration blue"
             src="/3d-illustration-blue-shape-fantastic-shape-simple-geometric-shap.png"
           />
@@ -200,12 +200,12 @@ export const HomePage = (): JSX.Element => {
   className="
     absolute
     w-[80px] h-[100px] 
-    top-[227px] right-[552px]
-    md:top-[227px] md:right-[473px]
+    top-[227px] right-[136px]
+    md:top-[227px] md:right-[151px]
     md:w-[100px] md:h-[120px]
     lg:w-[269px] lg:h-[327px]
     xl:w-[269px] xl:h-[327px]
-    lg:top-[1099px] lg:right-[973px]
+    lg:top-[1099px] lg:right-[856px]
     xl:top-[743px] xl:right-[1183px]
   "
   src="/3d-illustration-blue-shape-fantastic-shape-simple-geometric-shap-1.png"

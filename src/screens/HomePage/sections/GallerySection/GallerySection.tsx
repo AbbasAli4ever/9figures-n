@@ -207,7 +207,7 @@ const StackedCard = ({ item, index, total, sectionRef, isSticky, hasFinished }: 
         className={`${item.bgColor} w-full max-w-[340px] h-[520px] sm:max-w-[480px] sm:h-[560px] md:max-w-[700px] md:h-[420px] lg:max-w-[1200px] lg:h-[550px] xl:h-[596px] px-6 py-8 sm:px-8 sm:py-10 md:px-12 md:py-10 lg:px-20 lg:py-12 rounded-[24px] sm:rounded-[32px] lg:rounded-[50px] border-0 overflow-hidden relative shadow-2xl`}
       >
         <CardContent className="p-0 flex flex-col md:flex-row items-start md:items-center gap-4 md:gap-8 lg:gap-[32px] h-full relative">
-          {/* Background number */}
+          
           <div
             className="absolute top-[-60px] sm:top-[-80px] md:top-[-100px] lg:top-[calc(50%_-_375px)] left-[-30px] sm:left-[-40px] md:left-[-60px] lg:left-[-115px] w-[80px] sm:w-[120px] md:w-[140px] lg:w-[184px] text-[160px] sm:text-[220px] md:text-[260px] lg:text-[380px] leading-[180px] sm:leading-[240px] md:leading-[280px] lg:leading-[418px] opacity-10 font-bold text-white tracking-[0]"
             style={{ fontFamily: "'Outfit', Helvetica" }}
@@ -215,7 +215,7 @@ const StackedCard = ({ item, index, total, sectionRef, isSticky, hasFinished }: 
             {item.id}
           </div>
 
-          {/* Content */}
+        
           <div className="flex flex-col items-start w-full md:w-[55%] lg:w-[484px] gap-4 sm:gap-6 lg:gap-12 relative z-10">
             <div className="flex flex-col items-start w-full gap-3 sm:gap-4 lg:gap-6">
               <h3 
@@ -240,7 +240,7 @@ const StackedCard = ({ item, index, total, sectionRef, isSticky, hasFinished }: 
             </Button>
           </div>
 
-          {/* Image card */}
+          
           <div
             className="flex flex-col items-start bg-white shadow-[0px_0px_30px_rgba(7,42,63,0.2)] sm:shadow-[0px_0px_40px_rgba(7,42,63,0.2)] lg:shadow-[0px_0px_80px_rgba(7,42,63,0.2)] absolute w-[160px] sm:w-[200px] md:w-[240px] lg:w-[480px] xl:w-[589px] gap-[6px] sm:gap-[8px] lg:gap-[12px] p-[6px] sm:p-[8px] lg:p-[15px] bottom-[-30px] right-[-30px] sm:bottom-[-35px] sm:right-[-35px] md:bottom-[-20px] md:right-[-40px] lg:top-[153px] lg:left-auto lg:right-[60px] xl:left-[664px] rounded-[10px] sm:rounded-[12px] lg:rounded-[18px] rotate-[-8deg] sm:rotate-[-10deg] lg:rotate-[-15deg]"
           >
