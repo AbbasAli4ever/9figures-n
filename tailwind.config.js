@@ -5,7 +5,7 @@ module.exports = {
     "components/**/*.{ts,tsx}",
   ],
   theme: {
-    extend: {
+    extend: { 
       colors: {
         "app-border": "var(--app-border)",
         "dart-contentc5c8da": "var(--dart-contentc5c8da)",
