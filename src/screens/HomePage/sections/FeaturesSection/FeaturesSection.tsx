@@ -66,13 +66,13 @@ export const FeaturesSection = (): JSX.Element => {
         transition={{ duration: 1.2, ease: "easeOut" }}
       >
         <motion.h1
-          className="font-bold text-[#dfe5f9] text-[24px] lg:text-[66px] text-center [font-family:'Outfit',Helvetica] leading-0 lg:leading-[80px]"
+          className="font-normal text-[#dfe5f9] text-[24px] lg:text-[44px] text-center [font-family:'Outfit',Helvetica] leading-0 lg:leading-[60px]"
           initial={{ y: 60, opacity: 0 }}
           animate={isInView ? { y: 0, opacity: 1 } : {}}
           transition={{ duration: 1.2, ease: "easeOut" }}
         >
           We Exist to Make.<br />
-          <span className="text-[#FFDD00] italic font-playfair">Your Metrics Vroom</span>
+          <span className="text-[#dfe5f9] font-medium text-[24px] lg:text-[66px]  font-[Outfit]">Your Metrics<span className="text-[#FFDD00] font-normal text-[24px] lg:text-[66px] italic font-[Playfair]">Vroom</span> </span>
         </motion.h1>
 
         <motion.p

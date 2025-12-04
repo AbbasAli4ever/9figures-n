@@ -13,7 +13,7 @@ const galleryItems = [
     description:
       "Your dedicated CMO who's driven by problem solving. While connecting the dots between departments.",
     bgColor: "bg-[#4187fb]",
-    textColor: "text-[#e0e6fa]",
+    textColor: "text-[#E0E6FA]",
     image: "/group-691314586-107da02c-a9e4-440c-a29c-f2f5e292e67e-1.png",
   },
   {
@@ -219,7 +219,7 @@ const StackedCard = ({ item, index, total, sectionRef, isSticky, hasFinished }: 
           <div className="flex flex-col items-start w-full md:w-[55%] lg:w-[484px] gap-4 sm:gap-6 lg:gap-12 relative z-10">
             <div className="flex flex-col items-start w-full gap-3 sm:gap-4 lg:gap-6">
               <h3 
-                className="w-full font-bold text-[#C5C8DA] tracking-[0] whitespace-pre-line text-[28px] sm:text-[36px] md:text-[38px] lg:text-[48px] leading-[32px] sm:leading-[40px] md:leading-[42px] lg:leading-[54px]"
+                className="w-full font-bold text-[#FFFFFF] tracking-[0] whitespace-pre-line text-[28px] sm:text-[36px] md:text-[38px] lg:text-[48px] leading-[32px] sm:leading-[40px] md:leading-[42px] lg:leading-[54px]"
                 style={{ fontFamily: "'Outfit', Helvetica" }}
               >
                 {item.title}
@@ -232,7 +232,7 @@ const StackedCard = ({ item, index, total, sectionRef, isSticky, hasFinished }: 
               </p>
             </div>
 
-            <Button className="bg-[#e9c98e] hover:bg-[#e9c98e]/90 text-black font-medium w-[160px] sm:w-[180px] md:w-[200px] lg:w-[226px] h-[40px] sm:h-[44px] lg:h-[51px] rounded-[8px] text-[13px] sm:text-[14px] lg:text-[18px] tracking-[-0.5px] lg:tracking-[-0.9px] shadow-[2px_2px_0px_#ffffff] lg:shadow-[4px_4px_0px_#ffffff]">
+            <Button className="bg-[#FFDD00] hover:bg-[#e9c98e]/90 text-black font-medium w-[160px] sm:w-[180px] md:w-[200px] lg:w-[226px] h-[40px] sm:h-[44px] lg:h-[51px] rounded-[8px] text-[13px] sm:text-[14px] lg:text-[18px] tracking-[-0.5px] lg:tracking-[-0.9px] shadow-[2px_2px_0px_#ffffff] lg:shadow-[4px_4px_0px_#ffffff]">
               <span className="flex items-center gap-2 lg:gap-3">
                 Scale Up Call
                 <ArrowUpRight className="w-4 sm:w-[18px] lg:w-[20px] h-4 sm:h-[18px] lg:h-[20px]" />
@@ -242,7 +242,7 @@ const StackedCard = ({ item, index, total, sectionRef, isSticky, hasFinished }: 
 
           
           <div
-            className="flex flex-col items-start bg-white shadow-[0px_0px_30px_rgba(7,42,63,0.2)] sm:shadow-[0px_0px_40px_rgba(7,42,63,0.2)] lg:shadow-[0px_0px_80px_rgba(7,42,63,0.2)] absolute w-[160px] sm:w-[200px] md:w-[240px] lg:w-[480px] xl:w-[589px] gap-[6px] sm:gap-[8px] lg:gap-[12px] p-[6px] sm:p-[8px] lg:p-[15px] bottom-[-30px] right-[-30px] sm:bottom-[-35px] sm:right-[-35px] md:bottom-[-20px] md:right-[-40px] lg:top-[153px] lg:left-auto lg:right-[60px] xl:left-[664px] rounded-[10px] sm:rounded-[12px] lg:rounded-[18px] rotate-[-8deg] sm:rotate-[-10deg] lg:rotate-[-15deg]"
+            className="flex flex-col items-start bg-white shadow-[0px_0px_30px_rgba(7,42,63,0.2)] sm:shadow-[0px_0px_40px_rgba(7,42,63,0.2)] lg:shadow-[0px_0px_80px_rgba(7,42,63,0.2)] absolute w-[160px] sm:w-[200px] md:w-[240px] lg:w-[480px] xl:w-[589px] gap-[6px] sm:gap-[8px] lg:gap-[12px] p-[6px] sm:p-[8px] lg:p-[15px] bottom-[-30px] right-[-30px] sm:bottom-[-35px] sm:right-[-35px] md:bottom-[-20px] lg:bottom-[38px] md:right-[-40px] lg:top-[153px] lg:left-auto lg:right-[60px] xl:left-[664px] rounded-[10px] sm:rounded-[12px] lg:rounded-[18px] rotate-[-8deg] sm:rotate-[-10deg] lg:rotate-[-15deg]"
           >
             <div className="relative w-full overflow-hidden h-[120px] sm:h-[150px] md:h-[180px] lg:h-[260px] xl:h-[316px] rounded-[6px] sm:rounded-[8px] lg:rounded-[12px]">
               <img

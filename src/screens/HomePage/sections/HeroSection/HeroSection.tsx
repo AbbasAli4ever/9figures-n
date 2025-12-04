@@ -78,7 +78,7 @@ export const HeroSection = (): JSX.Element => {
       </div>
 
       {/* Images + Cards */}
-      <div className="flex flex-col md:flex-col lg:flex-col xl:flex-row  items-center justify-center relative w-full gap-6 sm:gap-8 md:gap-4 lg:gap-6">
+      <div className="flex flex-col md:flex-col lg:flex-col xl:flex-row  items-center justify-center relative w-full ">
         {heroImages.map((image, index) => (
           <AnimatedHeroCard
             key={`hero-item-${index}`}
@@ -119,7 +119,7 @@ const AnimatedHeroCard = ({ image, card }: { image: any; card: any }) => {
       />
 
       {/* Card overlay */}
-      <div className="w-full h-auto min-h-[140px] sm:min-h-[160px] md:min-h-[174px] justify-center gap-2 sm:gap-2.5 pt-[50px] sm:pt-[55px] md:pt-[60px] pb-5 sm:pb-6 px-5 sm:px-6 bg-[#dfe5f91a] rounded-[24px] sm:rounded-[28px] md:rounded-[30px] shadow-[6px_9px_24px_#0809161a,23px_36px_43px_#08091617,51px_82px_58px_#0809160d,91px_145px_69px_#08091603,142px_227px_75px_transparent,inset_-4px_17px_69px_#ffffff40] backdrop-blur-[11px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(11px)_brightness(100%)] flex items-start absolute bottom-[20px] sm:bottom-[25px] md:bottom-[30px] left-0">
+      <div className="w-[300px] md:w-[285px] lg:w-[340px] ml-4 lg:ml-[24px] h-auto min-h-[140px] sm:min-h-[160px] md:min-h-[174px] justify-center gap-2 sm:gap-2.5 pt-[50px] sm:pt-[55px] md:pt-[60px] pb-5 sm:pb-6 px-5 sm:px-6 bg-[#dfe5f91a] rounded-[24px] sm:rounded-[28px] md:rounded-[30px] shadow-[6px_9px_24px_#0809161a,23px_36px_43px_#08091617,51px_82px_58px_#0809160d,91px_145px_69px_#08091603,142px_227px_75px_transparent,inset_-4px_17px_69px_#ffffff40] backdrop-blur-[11px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(11px)_brightness(100%)] flex items-start absolute bottom-[20px] sm:bottom-[25px] md:bottom-[30px] left-0">
         <p className="flex-1 mt-[-1.00px] font-medium text-[#e0e6fa] text-[13px] sm:text-[14px] md:text-[15px] lg:text-base leading-[18px] sm:leading-[20px] md:leading-[22px] lg:leading-6 relative tracking-[0]" style={{ fontFamily: "'Outfit', Helvetica" }}>
           {card.description}
         </p>

@@ -41,7 +41,7 @@ export const ServicesSection = (): JSX.Element => {
         <CardContent className="p-0 w-full h-full flex flex-col gap-[100px]">
           <img className="w-[156px] h-9" alt="Group" src="/group-4-1-1.png" />
 
-          <div className="w-[289px] [font-family:'Lato',Helvetica] font-normal text-transparent text-[44px] tracking-[0] leading-[44px]">
+          <div className="w-[257px] [font-family:'Lato',Helvetica] font-normal text-transparent text-[44px] tracking-[0] leading-[44px]">
             <span className="font-bold text-white leading-[48.4px]">
               What Founders Say About{" "}
             </span>

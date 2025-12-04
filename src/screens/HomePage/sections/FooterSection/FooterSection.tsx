@@ -17,13 +17,13 @@ const socialLinks = [
   { icon: "/phone-3.svg", label: "Youtube" },
   { icon: "/phone-4.svg", label: "Linkedin" },
 ];
-
+ 
 export const FooterSection = (): JSX.Element => {
   return (
-    <footer className="relative w-full bg-[#0c112a] overflow-hidden">
-      <div className="relative z-10 max-w-[1280px] mx-auto px-5 lg:px-20">
-        <div className="pt-[150px] pl-6 lg:pl-8 pb-[98px]">
-          <div className="flex flex-col xl:flex-row items-center md:items-start justify-between gap-12 lg:gap-24 ml-0 md:ml-8">
+    <footer className="relative w-full bg-[#0c112a]  overflow-hidden">
+      <div className="relative z-10 max-w-[1440px] mx-auto ">
+        <div className="px-7 lg:px-10 py-7 lg:py-10">
+          <div className="flex flex-col xl:flex-row items-center md:items-start justify-between gap-12 lg:gap-24 ml-0 ">
             <div className="flex flex-col items-start gap-6 max-w-[641px]">
               <img
                 className="w-[104px] h-[24px] lg:w-[238px] lg:h-[55px]"
@@ -89,8 +89,8 @@ export const FooterSection = (): JSX.Element => {
           </div>
         </div>
 
-        <div className="flex flex-row items-center gap-[1rem] md:gap-[20rem] lg:gap-[38rem]    py-8  border-t border-[#ffffff1a]">
-  <p className="[font-family:'Outfit',Helvetica] font-medium text-white text-[14px] tracking-[0] leading-[21px] pl-[8rem] md:pl-2 lg:pl-8 text-center sm:text-left">
+        <div className="flex flex-row items-center px-10 justify-between   py-8  border-t border-[#ffffff1a]">
+  <p className="[font-family:'Outfit',Helvetica] font-medium text-white text-[14px] tracking-[0] leading-[21px] text-start">
     © 2025 All Right Reserved by 9FIGURES
   </p>
 
@@ -100,7 +100,7 @@ export const FooterSection = (): JSX.Element => {
   >
     <img className="w-5 h-5" alt="Back to top" src="/phone.svg" />
     
-    <span className="hidden sm:inline-block [font-family:'Outfit',Helvetica] font-medium text-white text-base tracking-[0] leading-[19.2px]">
+    <span className="inline-block [font-family:'Outfit',Helvetica] font-medium text-white text:sm lg:text-base tracking-[0] leading-[19.2px]">
       Back To Top
     </span>
   </Button>

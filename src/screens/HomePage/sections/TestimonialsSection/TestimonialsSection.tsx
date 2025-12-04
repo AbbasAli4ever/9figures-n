@@ -74,7 +74,7 @@ export const TestimonialsSection = (): JSX.Element => {
       </div>
 
       <div className="flex flex-col items-center justify-center gap-8 px-[100px] py-0 w-full max-w-[1296px]">
-        <div className="grid grid-col-1 xl:grid-cols-3 gap-8 w-[344px] xl:w-full">
+        <div className="grid grid-col-1 lg:grid-col-1 xl:grid-cols-3 gap-8 w-[344px]  xl:w-full">
           {testimonialCards.map((card, index) => {
             // Determine position in 3-column grid
             const column = index % 3;

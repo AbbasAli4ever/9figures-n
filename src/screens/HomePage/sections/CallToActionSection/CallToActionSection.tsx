@@ -21,19 +21,19 @@ export const CallToActionSection = (): JSX.Element => {
   };
 
   return (
-  <section
-  ref={ref}
-  className="flex flex-col w-full items-center gap-12 px-[100px] py-[150px] relative"
-  style={{
-    background: `url('/ellipse-1.png') center/cover no-repeat, linear-gradient(to bottom, transparent 80%, rgba(165, 33, 191, 0.8) 140%)`,
-    backgroundSize: 'cover',  // Ensure the image covers the section
-    backgroundPosition: 'center',  // Center the image
-    backgroundRepeat: 'no-repeat',  // Prevent the image from repeating
-  }}
->
-<div
-  className="flex flex-col items-center px-[203px] py-16 relative self-stretch w-[330px] md:w-[600px] lg:w-full bg-headings rounded-[32px] overflow-hidden border-[none] before:content-[''] before:absolute before:inset-0 before:p-px before:rounded-[32px] before:[background:linear-gradient(160deg,rgba(255,255,255,1)_0%,rgba(153,153,153,0)_100%),url('/path/to/your/ellipse-1.png')] before:[background-size:cover] before:[background-position:center] before:[background-repeat:no-repeat] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none"
->        <div className="absolute top-[533px] left-[calc(50%_-_720px)] w-[1440px] h-[1457px]">
+    <section
+      ref={ref}
+      className="flex flex-col w-full items-center gap-12   px-[0px] lg:px-[100px] py-[150px] relative"
+      style={{
+        background: `url('/ellipse-1.png') center/cover no-repeat, linear-gradient(to bottom, transparent 80%, rgba(165, 33, 191, 0.8) 140%)`,
+        backgroundSize: 'cover',  // Ensure the image covers the section
+        backgroundPosition: 'center',  // Center the image
+        backgroundRepeat: 'no-repeat',  // Prevent the image from repeating
+      }}
+    >
+      <div
+        className="flex flex-col max-w-[1440px] justify-center mx-auto items-center px-[0px]  lg:px-[203px] py-16 relative self-stretch w-[330px] md:w-[600px] lg:w-full bg-headings rounded-[32px] overflow-hidden border-[none] before:content-[''] before:absolute before:inset-0 before:p-px before:rounded-[32px] before:[background:linear-gradient(160deg,rgba(255,255,255,1)_0%,rgba(153,153,153,0)_100%),url('/path/to/your/ellipse-1.png')] before:[background-size:cover] before:[background-position:center] before:[background-repeat:no-repeat] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none"
+      >        <div className="absolute top-[533px] left-[calc(50%_-_720px)] w-[1440px] h-[1457px]">
           <div className="absolute top-0 left-[calc(50%_-_720px)] w-[1440px] h-[1457px] flex justify-center opacity-20">
             <img
               className="mt-[-16.9px] w-[1240px] h-[25.57px]"
@@ -65,7 +65,7 @@ export const CallToActionSection = (): JSX.Element => {
 
           {/* Animated Buttons */}
           <motion.div
-          ref={ref}
+            ref={ref}
             className="flex flex-col lg:flex-row gap-4 mt-8"
             initial="hidden"
             animate={controls}
