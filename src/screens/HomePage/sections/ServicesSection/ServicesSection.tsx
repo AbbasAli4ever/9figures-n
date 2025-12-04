@@ -58,19 +58,19 @@ export const ServicesSection = (): JSX.Element => {
           key={index}
           className="flex flex-col w-[330px] xl:w-full h-[475px] items-start justify-between p-6 flex-1 bg-headings rounded-[30px] border-0"
         >
-          <CardContent className="p-0 w-full flex flex-col gap-6">
+          <CardContent className="p-0 w-full flex flex-col gap-2">
             <img
               className="w-[116px] h-5"
               alt="Container"
               src={testimonial.stars}
             />
 
-            <p className="[font-family:'Outfit',Helvetica] font-normal text-dart-contente0e6fa text-base tracking-[0] leading-[23.8px]">
+            <p className="font-[Outfit] font-normal text-[#E0E6FA] text-[16px] tracking-[0] leading-[23.8px] mb-4">
               {testimonial.text}
             </p>
           </CardContent>
 
-          <CardContent className="p-0 w-full flex flex-col gap-6">
+          <CardContent className="p-0 w-full flex flex-col gap-4">
             <div className="flex items-start gap-8 w-full">
               {testimonial.metrics.map((metric, metricIndex) => (
                 <div key={metricIndex} className="flex flex-col gap-1 flex-1">
@@ -104,7 +104,7 @@ export const ServicesSection = (): JSX.Element => {
               src="/line-12.svg"
             />
 
-            <div className="flex flex-col items-start gap-2">
+            <div className="flex flex-col items-start gap-3">
               <div className="bg-[linear-gradient(90deg,rgba(255,255,255,1)_17%,rgba(175,190,250,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] font-h4-CARD font-[number:var(--h4-CARD-font-weight)] text-transparent text-[length:var(--h4-CARD-font-size)] tracking-[var(--h4-CARD-letter-spacing)] leading-[var(--h4-CARD-line-height)] whitespace-nowrap [font-style:var(--h4-CARD-font-style)]">
                 {testimonial.author}
               </div>
