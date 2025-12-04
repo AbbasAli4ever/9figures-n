@@ -29,19 +29,19 @@ export const NavigationSection = (): JSX.Element => {
           className="text-[22px] md:text-[40px] lg:text-[66px] font-bold text-[#c4c7d9] leading-0 lg:leading-[72.6px] font-[Outfit]  "
         >
           Having a Full-Stack<br />
-          <span className="font-semibold italic text-[#ffdd00] font-playfair">Creative</span>  Team.. Without Any of  <br />
+          <span className="font-normal italic text-[#ffdd00] font-[Playfair]">Creative</span>  Team.. Without Any of  <br />
           <span className="text-[22px] md:text-[40px] lg:text-[66px] font-bold text-[#c4c7d9] leading-0 lg:leading-[72.6px]">the Downsides, just imagine</span>
         </motion.h1>
         <div className="flex flex-col items-center gap-4 w-full" />
       </div>
 
-      <div className="flex flex-col xl:flex-row gap-8">
+      <div className="flex flex-col xl:flex-row gap-8 ml-4">
         <div className="flex flex-col gap-8">
           <Card
             className="
     rounded-[30px] border-0 bg-transparent shadow-none
     w-full
-    max-w-[360px] sm:max-w-[420px] md:max-w-[480px] lg:max-w-[520px]
+    max-w-[360px] lg:w-[392px]
     min-h-[179px]
   "
           >
@@ -112,7 +112,7 @@ export const NavigationSection = (): JSX.Element => {
           </Card>
 
 
-          <Card className="ml-4 lg:ml-0 w-[330px] md:[400px] h-[150px] lg:h-[179px]  lg:w-full rounded-[30px] border-0 shadow-[5px_2px_12px_#0000001a,20px_8px_22px_#00000017,45px_19px_29px_#0000000d,80px_34px_35px_#00000003,125px_53px_38px_transparent] bg-[linear-gradient(153deg,rgba(56,69,104,1)_0%,rgba(26,75,145,1)_100%)]">
+          <Card className="ml-4 lg:ml-0 w-[330px] md:[400px] h-[150px] lg:h-[179px]  lg:w-[392px] rounded-[30px] border-0 shadow-[5px_2px_12px_#0000001a,20px_8px_22px_#00000017,45px_19px_29px_#0000000d,80px_34px_35px_#00000003,125px_53px_38px_transparent] bg-[linear-gradient(153deg,rgba(56,69,104,1)_0%,rgba(26,75,145,1)_100%)]">
             <CardContent className="flex flex-row items-center justify-between p-8 h-full gap-4">
               {/* TEXT LEFT */}
               <div className="flex flex-col gap-1">
@@ -137,7 +137,7 @@ export const NavigationSection = (): JSX.Element => {
 
         <div className="flex">
           <video
-            className="w-full h-[470px] rounded-[30px] object-cover"
+            className="w-[392px] h-[500px] rounded-[30px] object-cover"
             src="/girl.mp4"      // replace with actual video file
             autoPlay
             loop
@@ -147,7 +147,7 @@ export const NavigationSection = (): JSX.Element => {
         </div>
 
         <div className="flex flex-col gap-8 ">
-          <Card className="flex-1 w-[330px] lg:w-full  ml-4 lg:ml-0 rounded-[30px] border-0 shadow-[5px_2px_12px_#0000001a,20px_8px_22px_#00000017,45px_19px_29px_#0000000d,80px_34px_35px_#00000003,125px_53px_38px_transparent] bg-[linear-gradient(153deg,rgba(56,69,104,1)_0%,rgba(26,75,145,1)_100%)]">
+          <Card className="p-[1rem] flex-1 w-[330px] lg:w-[392px]  ml-4 lg:ml-0 rounded-[30px] border-0 shadow-[5px_2px_12px_#0000001a,20px_8px_22px_#00000017,45px_19px_29px_#0000000d,80px_34px_35px_#00000003,125px_53px_38px_transparent] bg-[linear-gradient(153deg,rgba(56,69,104,1)_0%,rgba(26,75,145,1)_100%)]">
             <CardContent className="flex flex-row items-center justify-between gap-2 ">
               {/* TEXT LEFT */}
               <div className="flex flex-col w-full sm:w-[233px]">
@@ -210,8 +210,8 @@ export const NavigationSection = (): JSX.Element => {
           </Card>
 
 
-          <Card className="flex-1 w-[330px] lg:w-full  ml-4 lg:ml-0 rounded-[30px] border-0 shadow-[5px_2px_12px_#0000001a,20px_8px_22px_#00000017,45px_19px_29px_#0000000d,80px_34px_35px_#00000003,125px_53px_38px_transparent] bg-[linear-gradient(153deg,rgba(56,69,104,1)_0%,rgba(26,75,145,1)_100%)]">
-            <CardContent className="p-2 flex flex-row items-center justify-between gap-2  ">
+          <Card className="flex-1 w-[330px] lg:w-[392px]  ml-4 lg:ml-0 rounded-[30px] border-0 shadow-[5px_2px_12px_#0000001a,20px_8px_22px_#00000017,45px_19px_29px_#0000000d,80px_34px_35px_#00000003,125px_53px_38px_transparent] bg-[linear-gradient(153deg,rgba(56,69,104,1)_0%,rgba(26,75,145,1)_100%)]">
+            <CardContent className="p-[1.5rem] flex flex-row items-center justify-between gap-2  ">
               {/* TEXT LEFT */}
               <div className="flex flex-col w-full sm:w-[233px]">
                 <div className="inline-flex items-center">

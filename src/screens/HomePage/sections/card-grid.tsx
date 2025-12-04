@@ -26,7 +26,7 @@ const logos = [
 export const CardGrid = () => {
   return (
     <motion.div
-      className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 xl:grid-cols-5 gap-4 w-full px-20"
+      className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 xl:grid-cols-5 gap-4 w-full "
       variants={{
         hidden: { opacity: 0 },
         show: { opacity: 1 },

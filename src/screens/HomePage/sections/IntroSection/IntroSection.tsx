@@ -216,15 +216,15 @@ export const IntroSection = (): JSX.Element => {
                 {" "}
                 for <br /> eCom & DTC Brands, Helping <br />
               </span>
-              <span className="font-semibold italic text-[#ffdd00] text-[24px] md:text-[40px] lg:text-[70px]">
+              <span className="font-normal  font-[Playfair] italic text-[#ffdd00] text-[24px] md:text-[40px] lg:text-[70px]">
                 scale
               </span>
-              <span className="font-semibold italic text-[#dfe5f9] text-[24px] lg:text-[70px]">
+              <span className="font-normal italic text-[#dfe5f9] text-[24px] lg:text-[70px]">
                 {" "}
                 to 8
               </span>
-              <span className="font-bold italic text-[#dfe5f9] text-xl">–</span>
-              <span className="font-semibold italic text-[#dfe5f9] text-[24px] lg:text-[70px]">
+              <span className="font-normal italic font-[Playfair] text-[#dfe5f9] text-xl">–</span>
+              <span className="font-normal italic text-[#dfe5f9] font-[Playfair] text-[24px] lg:text-[70px]">
                 9 figures
               </span>
             </motion.h1>

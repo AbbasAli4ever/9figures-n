@@ -142,10 +142,11 @@ export const HomePage = (): JSX.Element => {
 
           <TestimonialsSection />
 
-          <CallToActionSection />
-
-          <FooterSection />
         </div>
+
+          <CallToActionSection />
+  <FooterSection />
+        
       </main>
 
       {/* <div className="flex flex-col w-[672px] items-center gap-4 absolute top-[2832px] left-96"> */}
