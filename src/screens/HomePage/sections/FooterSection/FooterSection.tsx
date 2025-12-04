@@ -1,3 +1,4 @@
+import { ArrowUpRightIcon } from "lucide-react";
 import React from "react";
 import { Button } from "../../../../components/ui/button";
 
@@ -21,11 +22,11 @@ export const FooterSection = (): JSX.Element => {
   return (
     <footer className="relative w-full bg-[#0c112a] overflow-hidden">
       <div className="relative z-10 max-w-[1280px] mx-auto px-5 lg:px-20">
-        <div className="pt-[150px] pb-[98px]">
+        <div className="pt-[150px] pl-6 lg:pl-8 pb-[98px]">
           <div className="flex flex-col xl:flex-row items-center md:items-start justify-between gap-12 lg:gap-24 ml-0 md:ml-8">
             <div className="flex flex-col items-start gap-6 max-w-[641px]">
               <img
-                className="w-[104px] h-[24px]  lg:w-[238px] lg:h-[55px]"
+                className="w-[104px] h-[24px] lg:w-[238px] lg:h-[55px]"
                 alt="9Figures Logo"
                 src="/group-4-1-2.png"
               />
@@ -88,25 +89,37 @@ export const FooterSection = (): JSX.Element => {
           </div>
         </div>
 
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 py-8 border-t border-[#ffffff1a]">
-          <p className="[font-family:'Outfit',Helvetica] font-medium text-white text-sm tracking-[0] leading-[21px] text-center sm:text-left">
-            © 2025 All Right Reserved by 9FIGURES
-          </p>
+        <div className="flex flex-row items-center gap-[1rem] md:gap-[20rem] lg:gap-[38rem]    py-8  border-t border-[#ffffff1a]">
+  <p className="[font-family:'Outfit',Helvetica] font-medium text-white text-[14px] tracking-[0] leading-[21px] pl-[8rem] md:pl-2 lg:pl-8 text-center sm:text-left">
+    © 2025 All Right Reserved by 9FIGURES
+  </p>
 
-          <Button
-            variant="outline"
-            className="inline-flex items-center gap-3 px-3 py-2 rounded-[48px] border border-[#ffffff4c] bg-transparent hover:bg-white/10 transition-colors"
-          >
-            <img className="w-5 h-5" alt="Back to top" src="/phone.svg" />
-            <span className="[font-family:'Outfit',Helvetica] font-medium text-white text-base tracking-[0] leading-[19.2px]">
-              Back To Top
-            </span>
-          </Button>
-        </div>
+  <Button
+    variant="outline"
+    className="inline-flex items-center gap-3 px-3 py-2 rounded-[48px] border border-[#ffffff4c] bg-transparent hover:bg-white/10 transition-colors"
+  >
+    <img className="w-5 h-5" alt="Back to top" src="/phone.svg" />
+    
+    <span className="hidden sm:inline-block [font-family:'Outfit',Helvetica] font-medium text-white text-base tracking-[0] leading-[19.2px]">
+      Back To Top
+    </span>
+  </Button>
+</div>
+
       </div>
 
-      <div className="absolute top-[345px] left-[-679px] w-[2119px] h-[1158px] rounded-[1059.5px/579px] blur-[174.85px] [background:radial-gradient(50%_50%_at_50%_50%,rgba(32,98,186,1)_0%,rgba(165,33,191,0)_100%)] pointer-events-none" />
+      {/* Custom Background with Gradient Image */}
+      <div
+        className="absolute top-[345px] left-[-679px] w-full h-[1158px] rounded-[1059.5px/579px] blur-[700.85px] pointer-events-none"
+        style={{
+          background: `radial-gradient(circle at 50% 50%, #2062BA 0%, rgba(165, 33, 191, 0.8) 50%, rgba(128, 0, 128, 0) 100%), url('/path/to/gradient.png')`,
+          backgroundSize: 'cover', // Ensures the image covers the area
+          backgroundPosition: 'center', // Centers the image within the element
+          backgroundRepeat: 'no-repeat', // Prevents image repetition
+        }}
+      />
 
+      {/* Additional Decorations */}
       <img
         className="absolute top-[-162px] left-[-197px] w-[744px] h-[523px] pointer-events-none"
         alt="Vector decoration"

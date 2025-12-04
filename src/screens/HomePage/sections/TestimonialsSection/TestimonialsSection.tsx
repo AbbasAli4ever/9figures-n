@@ -53,7 +53,7 @@ export const TestimonialsSection = (): JSX.Element => {
 
   return (
     <section className="flex flex-col w-full items-center gap-12 px-0 py-[60px] lg:py-[150px]">
-      <div className="w-full max-w-[962px] h-[149px]" />
+      {/* <div className="w-full max-w-[962px] h-[149px]" /> */}
       <div
         ref={ref}
         className="flex flex-col w-[300px] lg:w-full max-w-[926px] items-center justify-center gap-4 relative text-center"
@@ -62,10 +62,10 @@ export const TestimonialsSection = (): JSX.Element => {
           initial={{ opacity: 0, y: 20 }}
           animate={controls}
           transition={{ duration: 0.8 }}
-          className= " text-[24px] lg:text-[66px] font-bold text-[#c4c7d9] leading-0 lg:leading-[72.6px] font-[Outfit]"
+          className=" text-[24px] lg:text-[66px] font-bold text-[#c4c7d9] leading-0 lg:leading-[72.6px] font-[Outfit]"
         >
           Why&nbsp;
-          <span className="font-semibold italic text-[#ffdd00] font-[Playfair] ">
+          <span className=" italic font-normal text-[#ffdd00] font-[Playfair] ">
             9Figures
           </span>
           &nbsp;Would Be the
@@ -105,12 +105,13 @@ export const TestimonialsSection = (): JSX.Element => {
                 whileInView="visible"
                 viewport={{ once: true, margin: "-100px" }}
               >
-                <Card className="bg-[#dfe5f91a] w-[344px] lg:w-full rounded-[30px] shadow-[-10px_2px_21px_#00000012,-38px_6px_39px_#0000000f,-86px_14px_52px_#0000000a,-153px_24px_62px_#00000003,-238px_38px_68px_transparent] backdrop-blur-[11px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(11px)_brightness(100%)] border-0">
-                  <CardContent className="flex flex-col items-start gap-6 p-6">
+                <Card
+                  className="bg-[#E0E6FA]/10 w-[344px] lg:w-full rounded-[30px] shadow-[-10px_2px_21px_#00000012,-38px_6px_39px_#0000000f,-86px_14px_52px_#0000000a,-153px_24px_62px_#00000003,-238px_38px_68px_transparent] backdrop-blur-[11px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(11px)_brightness(100%)] border-0"
+                >                  <CardContent className="flex flex-col items-start gap-6 p-6">
                     <img className="w-10 h-10" alt={card.title} src={card.icon} />
 
                     <div className="flex flex-col gap-4 w-full">
-                      <h4 className="font-h4-CARD font-[number:var(--h4-CARD-font-weight)] text-dart-contente0e6fa text-[length:var(--h4-CARD-font-size)] tracking-[var(--h4-CARD-letter-spacing)] leading-[var(--h4-CARD-line-height)] [font-style:var(--h4-CARD-font-style)] whitespace-pre-line">
+                      <h4 className="font-h4-CARD font-medium  text-dart-contente0e6fa text-[length:var(--h4-CARD-font-size)] tracking-[var(--h4-CARD-letter-spacing)] leading-[var(--h4-CARD-line-height)] [font-style:var(--h4-CARD-font-style)] whitespace-pre-line">
                         {card.title}
                       </h4>
 
