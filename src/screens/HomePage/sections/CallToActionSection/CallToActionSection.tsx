@@ -46,7 +46,7 @@ export const CallToActionSection = (): JSX.Element => {
         </div>
 
         <div className="flex flex-col w-[611px] items-center justify-center gap-4 lg:gap-8 relative z-10">
-          <div className="flex flex-col items-center justify-center gap-4 lg:gap-8 relative self-stretch w-full">
+          <div className="flex flex-col items-center justify-center gap-4 lg:gap-6 relative self-stretch w-full">
             <h2 className=" w-[300px] lg:w-[612px] mt-[-1px] ml-[-0.5px] mr-[-0.5px] [font-family:'Outfit',Helvetica] font-bold text-dart-contente0e6fa text-[20px] lg:text-[66px] text-center tracking-[-0.66px] leading-0 lg:leading-[72.6px]">
               <span className="text-[#dfe5f9] tracking-[-0.44px]">
                 Ready to Build a{" "}

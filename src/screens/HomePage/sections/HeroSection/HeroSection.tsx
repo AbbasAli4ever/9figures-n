@@ -12,14 +12,16 @@ const heroCards = [
   },
   {
     number: "2",
-    title: "We Build, Fast.",
-    description:
-      "100s of proven to work ads, custom funnels, unbeatable offers, consistent emails and strategy under one efficient roof",
+    title: "We Test, A Lot.",
+   
+    description: "It takes us 3 days to test and rebuild creatives. We move.",
+
   },
   {
     number: "3",
-    title: "We Test, A Lot.",
-    description: "It takes us 3 days to test and rebuild creatives. We move.",
+     title: "We Build, Fast.",
+    description:
+      "100s of proven to work ads, custom funnels, unbeatable offers, consistent emails and strategy under one efficient roof",
   },
 ];
 
@@ -52,11 +54,19 @@ export const HeroSection = (): JSX.Element => {
     <section className="flex flex-col w-full items-center gap-8 sm:gap-10 md:gap-12 px-6 sm:px-6 md:px-8 py-16 sm:py-20 md:py-[150px] relative">
       {/* Heading */}
       <div ref={ref} className="flex flex-col w-full max-w-[340px] sm:max-w-[600px] md:max-w-[800px] lg:max-w-[926px] items-center justify-center gap-3 sm:gap-4 relative text-center">
+
+
+  <div className="absolute left-[-160px] top-18 h-[400px] w-[600px] blur-[100px] -z-999"
+       style={{ background: "radial-gradient(circle, rgba(26,75,145,1) 0%, rgba(2,22,57,0) 70%)" }}>
+  </div>
+
+
+
         <motion.h1
           initial={{ opacity: 0, y: 20 }}
           animate={controls}
           transition={{ duration: 0.8 }}
-          className="text-[32px] sm:text-[42px] md:text-[54px] lg:text-[66px] font-bold text-[#c4c7d9] leading-[36px] sm:leading-[48px] md:leading-[60px] lg:leading-[72.6px]"
+          className="text-[32px] sm:text-[42px] md:text-[54px] lg:text-[66px] font-bold text-[#c4c7d9] leading-[36px] sm:leading-[48px] md:leading-[60px] lg:leading-[72.6px] z-10"
           style={{ fontFamily: "'Outfit', Helvetica" }}
         >
           No Magic, Only Data and Processes That{" "}
@@ -65,7 +75,6 @@ export const HeroSection = (): JSX.Element => {
           </span>{" "}
           Brands Like Yours
         </motion.h1>
-
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={controls}
@@ -87,7 +96,10 @@ export const HeroSection = (): JSX.Element => {
           />
         ))}
       </div>
+     
+      
     </section>
+    
   );
 };
 
@@ -110,10 +122,10 @@ const AnimatedHeroCard = ({ image, card }: { image: any; card: any }) => {
       animate={controls}
       initial={{ opacity: 0, y: 50 }}
       transition={{ duration: 0.8 }}
-      className="relative w-full max-w-[340px] sm:max-w-[380px] md:max-w-[320px] lg:max-w-[392px] h-[500px] sm:h-[560px] md:h-[580px] lg:h-[608px] flex-shrink-0"
+      className="relative w-full max-w-[340px] sm:max-w-[380px] md:max-w-[320px] lg:max-w-[479px] h-[500px] sm:h-[560px] md:h-[580px] lg:h-[608px] flex-shrink-0"
     >
       <img
-        className="w-full h-full object-cover rounded-[16px] sm:rounded-[18px] md:rounded-[20px]"
+        className="w-full h-full object-cover  z-10"
         alt={image.alt}
         src={image.src}
       />
@@ -134,6 +146,14 @@ const AnimatedHeroCard = ({ image, card }: { image: any; card: any }) => {
             {card.title}
           </h4>
         </div>
+  <div
+  className="absolute left-0 top-0 h-[200px] w-full blur-[100px] -z-10"
+  style={{
+    background: "linear-gradient(90deg, #A521BF 0%, rgba(165,33,191,0) 40%)",
+  }}
+></div>
+
+
       </div>
     </motion.div>
   );

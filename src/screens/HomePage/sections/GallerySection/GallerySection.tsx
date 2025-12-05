@@ -42,6 +42,7 @@ export const GallerySection = () => {
   const [isSticky, setIsSticky] = useState(false);
   const [hasFinished, setHasFinished] = useState(false);
   const [isHeadingInView, setIsHeadingInView] = useState(false);
+  
 
   useEffect(() => {
     const handleScroll = () => {
@@ -86,40 +87,32 @@ export const GallerySection = () => {
       className="relative w-full"
       style={{ height: `${(galleryItems.length + 1) * 100}vh` }}
     >
-      {/* Heading Section */}
-      <div 
-        ref={headingRef}
-        className={`${isSticky ? 'fixed' : 'absolute'} ${isSticky ? 'top-[10vh] sm:top-[12vh] md:top-[15vh]' : 'top-[15vh] sm:top-[20vh] md:top-[25vh]'} left-0 right-0 flex justify-center px-4 z-10`}
-        style={{
-          opacity: isHeadingInView ? 1 : 0,
-          transform: isHeadingInView ? 'translateY(0)' : 'translateY(60px)',
-          transition: 'opacity 1.2s ease-out, transform 1.2s ease-out'
-        }}
-      >
-        <div className="flex flex-col w-full max-w-[340px] sm:max-w-[500px] md:max-w-[600px] lg:max-w-[672px] items-center gap-3 sm:gap-4">
-          <h2
-            className="self-stretch font-normal text-transparent text-[24px] sm:text-[28px] md:text-[30px] lg:text-[33px] text-center tracking-[0] leading-[28px] sm:leading-[30px] md:leading-[32px] lg:leading-[33px]"
-            style={{ fontFamily: "'Outfit', Helvetica" }}
-          >
-            <span className="font-bold text-white">Full </span>
-            <span className="font-semibold italic text-[#ffdd00]" style={{ fontFamily: "'Playfair Display', Helvetica" }}>
-              Circle
-            </span>
-            <span className="font-bold text-white"> Performance</span>
-          </h2>
+   
+     <div 
+  ref={headingRef}
+  className="absolute top-[-93px] left-0 right-0 flex justify-center px-4 z-10"
+>
+  <div className="flex flex-col w-full max-w-[340px] sm:max-w-[500px] md:max-w-[600px] lg:max-w-[672px] items-center gap-3 sm:gap-4 ">
+    <h2
+      className="self-stretch font-normal text-transparent text-[24px] sm:text-[28px] md:text-[30px] lg:text-[33px] text-center tracking-[0] leading-[28px] sm:leading-[30px] md:leading-[32px] lg:leading-[33px]"
+      style={{ fontFamily: "'Outfit', Helvetica" }}
+    >
+      <span className="font-bold text-white text-[66px] leading-[110px] ">Full </span>
+      <span className="font-semibold text-[66px] italic text-[#ffdd00] " style={{ fontFamily: "'Playfair Display', Helvetica" }}>
+        Circle <br/>
+      </span>
+      <span className="font-bold text-[66px] text-white "> Performance</span>
+    </h2>
 
-          <p
-            className="self-stretch font-normal text-[#fffefe99] text-[14px] sm:text-[16px] md:text-[18px] lg:text-[20px] text-center leading-[20px] sm:leading-[24px] md:leading-[26px] lg:leading-[28px]"
-            style={{
-              opacity: isHeadingInView ? 1 : 0,
-              transform: isHeadingInView ? 'translateY(0)' : 'translateY(40px)',
-              transition: 'opacity 1.2s ease-out 0.3s, transform 1.2s ease-out 0.3s'
-            }}
-          >
-            From creatives to emails.
-          </p>
-        </div>
-      </div>
+    <p
+      className="self-stretch font-normal text-[#fffefe99] text-[14px] sm:text-[16px] md:text-[18px] lg:text-[20px] text-center leading-[20px] sm:leading-[24px] md:leading-[26px] lg:leading-[28px] "
+      style={{ fontFamily: "'Outfit', Helvetica" }}
+    >
+      From creatives to emails.
+    </p>
+  </div>
+</div>
+
 
       {/* Cards Section */}
       <div className={`${isSticky ? 'fixed top-0 left-0' : hasFinished ? 'absolute bottom-0 left-0' : 'absolute top-0 left-0'} w-full h-screen flex items-center justify-center`}>

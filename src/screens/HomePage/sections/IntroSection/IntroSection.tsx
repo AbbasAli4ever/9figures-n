@@ -81,7 +81,7 @@ export const IntroSection = (): JSX.Element => {
       initial="hidden"
       animate="show"
       variants={staggerParent}
-      className="relative w-full h-[1024px] bg-[#0c112a] overflow-hidden"
+      className="relative w-full h-[824px] bg-[#0c112a] overflow-hidden"
     >
       {/* ====================================================== */}
       {/* 🔥 INTRO SPLASH – ONLY SHOWS LOGO FOR 1 SECOND */}
@@ -185,7 +185,7 @@ export const IntroSection = (): JSX.Element => {
           {/* ====================================================== */}
           <motion.div
             variants={staggerParent}
-            className="flex flex-col w-[1097px] items-center gap-[18px] lg:gap-[35px] absolute top-[calc(50%-368px)] left-[calc(50%-549px)]"
+            className="flex flex-col w-[1097px] items-center gap-[18px] lg:gap-[35px] absolute xl:mt-[8%] 2xl:mt-[4%] left-[calc(50%-549px)]"
           >
             {/* Inline Logo Inside Main Section */}
             {/* <motion.img
@@ -216,10 +216,10 @@ export const IntroSection = (): JSX.Element => {
                 {" "}
                 for <br /> eCom & DTC Brands, Helping <br />
               </span>
-              <span className="font-normal  font-[Playfair] italic text-[#ffdd00] text-[24px] md:text-[40px] lg:text-[70px]">
+              <span className=" font-[Playfair] font-semibold italic text-[#ffdd00] text-[24px] md:text-[40px] lg:text-[70px]">
                 scale
               </span>
-              <span className="font-normal italic text-[#dfe5f9] text-[24px] lg:text-[70px]">
+              <span className="font-normal font-[Playfair] italic  text-[#dfe5f9] text-[24px] lg:text-[70px]">
                 {" "}
                 to 8
               </span>
@@ -236,7 +236,7 @@ export const IntroSection = (): JSX.Element => {
             >
               Paid ads, scroll-stopping creatives, email, landing pages, and
               proven strategy <br />
-              E-commerce growth delivered through clean, efficient,
+              E-commerce growth delivered through clean, efficient,and
               high-performing processes
             </motion.p>
 
@@ -246,7 +246,7 @@ export const IntroSection = (): JSX.Element => {
                 <span className="font-medium text-black text-lg tracking-[-0.90px]">
                   Scale Up Call
                 </span>
-                <ArrowUpRightIcon className="w-5 h-5 ml-3" />
+                <ArrowUpRightIcon className="w-5 h-5 ml-3 text-black" />
               </Button>
             </motion.div>
           </motion.div>

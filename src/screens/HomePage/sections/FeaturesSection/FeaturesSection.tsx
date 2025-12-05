@@ -58,6 +58,12 @@ export const FeaturesSection = (): JSX.Element => {
 
   return (
     <section ref={sectionRef} className="flex flex-col items-center gap-14  py-[20px] lg:py-[150px] w-full px-6">
+      
+
+<div className="absolute  -right-[200px]   h-[400px] w-[400px] bg-[#1A4B91] blur-[100px] "></div>
+
+  {/* Right gradient */}
+  <div className="absolute  -left-[200px]   h-[400px] w-[400px] bg-[#1A4B91] blur-[100px] "></div>
       {/* Smooth Text Animation */}
       <motion.div
         className="flex flex-col items-center justify-center gap-4 w-full"
@@ -76,7 +82,7 @@ export const FeaturesSection = (): JSX.Element => {
         </motion.h1>
 
         <motion.p
-          className="max-w-[314px] lg:max-w-[682px] text-[14px] lg:font-p2  text-[#fffefe99] text-center tracking-[0.5px] leading-0 lg:leading-[1.5rem]"
+          className="max-w-[314px] lg:max-w-[682px] text-[14px] lg:font-[20px]  text-[#fffefe99] text-center tracking-[1.5px] leading-0 lg:leading-[1.5rem]"
           initial={{ y: 40, opacity: 0 }}
           animate={isInView ? { y: 0, opacity: 1 } : {}}
           transition={{ duration: 1.2, ease: "easeOut", delay: 0.3 }}
@@ -86,7 +92,7 @@ export const FeaturesSection = (): JSX.Element => {
       </motion.div>
 
       {/* Counter Cards */}
-      <div className="flex flex-col lg:flex-row items-center lg:items-start justify-center gap-8 w-full ">
+      <div className="flex flex-col lg:flex-row items-center lg:items-start justify-center gap-8 w-[392px] ">
         {counterDigits.map((counter, counterIndex) => (
           <Card
             key={counterIndex}
