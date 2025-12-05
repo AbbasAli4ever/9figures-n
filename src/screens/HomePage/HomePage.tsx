@@ -54,13 +54,13 @@ export const HomePage = (): JSX.Element => {
       <main className="flex flex-col w-full items-center relative pt-20">
         <IntroSection />
       
-          <div className="flex justify-center w-full bg-[linear-gradient(180deg,rgba(2,22,57,1)_0%,rgba(22,73,123,1)_50%,rgba(15,34,70,1)_91%,rgba(14,28,59,1)_94%,rgba(12,17,42,1)_100%),linear-gradient(0deg,rgba(255,255,255,1)_0%,rgba(255,255,255,1)_100%)]">
+          <div className="flex justify-center w-full bg-[linear-gradient(180deg,rgba(2,22,57,1)_0%,rgba(22,73,123,1)_50%,rgba(15,34,70,1)_91%,rgba(14,28,59,1)_94%,rgba(12,17,42,1)_100%),linear-gradient(0deg,rgba(255,255,255,1)_0%,rgba(255,255,255,1)_100%)] pb-[120px]">
 
         
           <section className="flex flex-col items-center justify-center gap-12 lg:px-14 relative self-stretch w-[1440px] ">
           
             <img
-              className="absolute bottom-[-39px] right-[303px] md:bottom-[-39px] md:right-[543px]  lg:top-[104px] lg:right-[15px] xl:right-[1px] w-[80px] h-[100px] lg:w-[269px] lg:h-[327px]"
+              className="absolute bottom-[-39px] right-[303px] md:bottom-[-39px] md:right-[543px]  lg:top-[91px] lg:right-[15px] xl:right-[1px] w-[80px] h-[100px] lg:w-[269px] lg:h-[327px]"
               alt="Element illustration blue"
               src="/3d-illustration-blue-shape-fantastic-shape-simple-geometric-shap.png"
             />
@@ -98,7 +98,7 @@ export const HomePage = (): JSX.Element => {
                 }}
               >
                 Join Brands That{" "}
-                <span className="text-[#FFDD00] italic font-playfair">
+                <span className="text-[#FFDD00] font-normal italic font-[Playfair]">
                   Grow
                 </span>
               </motion.h1>

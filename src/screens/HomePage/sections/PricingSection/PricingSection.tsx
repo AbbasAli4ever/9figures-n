@@ -74,6 +74,7 @@ export const PricingSection = (): JSX.Element => {
       className="flex flex-col items-center justify-center gap-8 lg:gap-12 px-4 lg:px-[100px] py-12 lg:py-[150px] w-full"
       ref={ref}
     >
+      
       {/* Heading */}
       <motion.div
         initial="hidden"
@@ -83,11 +84,14 @@ export const PricingSection = (): JSX.Element => {
         }}
         className="flex flex-col items-center justify-center gap-3 lg:gap-4 w-full max-w-[1240px] px-4"
       >
+         <div className="absolute left-[-60px] top-18 h-[400px] w-[600px] blur-[100px] -z-999"
+       style={{ background: "radial-gradient(circle, rgba(26,75,145,1) 0%, rgba(2,22,57,0) 70%)" }}>
+  </div>
         <motion.h2
           variants={headingVariant}
           className="font-normal text-transparent text-[32px] lg:text-[66px] text-center tracking-[0] leading-[1.1] lg:leading-[72.6px]"
         >
-          <span className="font-[Playfair_Display] font-medium italic text-[#ffdd00]">
+          <span className="font-[Playfair] font-normal italic text-[#ffdd00]">
             Success
           </span>
           <span className="font-[Outfit] font-medium text-white"> Stories</span>
