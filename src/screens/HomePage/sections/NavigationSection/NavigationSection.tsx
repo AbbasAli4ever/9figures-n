@@ -20,7 +20,7 @@ export const NavigationSection = (): JSX.Element => {
        style={{ background: "radial-gradient(circle, rgba(26,75,145,1) 0%, rgba(2,22,57,0) 70%)" }}>
   </div>
       <div
-        className="flex flex-col w-full max-w-[960px] text-center items-center gap-0 sm:gap-8 z-10 "
+        className="flex flex-col w-full max-w-[960px] text-center items-center gap-0 sm:gap-8 "
         ref={ref}
       >
         <motion.h1
