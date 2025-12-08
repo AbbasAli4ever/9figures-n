@@ -5,7 +5,7 @@ import { motion, useAnimation, useInView } from "framer-motion";
 const testimonialCards = [
   {
     icon: "/spend.svg",
-    title: "People who've spent $700k/day on Meta",
+    title: "People who've spent $700k/\nday on Meta",
     description:
       "Unlike other agencies, we build our own ecom brands, which lets us have unique ideations and economics that attract A class talent",
   },
@@ -52,7 +52,14 @@ export const TestimonialsSection = (): JSX.Element => {
   }, [isInView, controls]);
 
   return (
-    <section className="flex flex-col w-full items-center gap-12 px-0 py-[60px] lg:py-[150px]">
+    <section className="flex flex-col w-full relative z-10 items-center gap-4 sm:gap-12 px-0 py-0 sm:py-[60px] lg:py-[150px]">
+       <div
+          className="absolute block sm:hidden right-[100px] bottom-[100px] rotate-45 h-[1000px] w-[400px] blur-[200px] -z-999"
+          style={{
+            background:
+              "radial-gradient(circle, rgba(26,75,145,1) 0%, rgba(2,22,57,0) 70%)",
+          }}
+        ></div>
       {/* <div className="w-full max-w-[962px] h-[149px]" /> */}
       <div
         ref={ref}
@@ -62,7 +69,7 @@ export const TestimonialsSection = (): JSX.Element => {
           initial={{ opacity: 0, y: 20 }}
           animate={controls}
           transition={{ duration: 0.8 }}
-          className=" text-[24px] lg:text-[66px] font-bold text-[#c4c7d9] leading-0 lg:leading-[72.6px] font-[Outfit]"
+          className=" text-[24px] lg:text-[66px] font-bold text-[#c4c7d9] leading-[25px] sm:leading-0 lg:leading-[72.6px] font-[Outfit]"
         >
           Why&nbsp;
           <span className=" italic font-normal text-[#ffdd00] font-[Playfair] ">
@@ -73,8 +80,8 @@ export const TestimonialsSection = (): JSX.Element => {
         </motion.h1>
       </div>
 
-      <div className="flex flex-col items-center justify-center gap-8 px-[100px] py-0 w-full max-w-[1296px]">
-        <div className="grid grid-col-1 lg:grid-col-1 xl:grid-cols-3 gap-8 w-[344px]  xl:w-full">
+      <div className="flex flex-col items-center justify-center gap-8 px-4 sm:px-[100px] py-0 w-full max-w-[1296px]">
+        <div className="grid grid-col-1 lg:grid-col-1 xl:grid-cols-3 gap-4 sm:gap-8 w-full sm:w-[344px]  xl:w-full">
           {testimonialCards.map((card, index) => {
             // Determine position in 3-column grid
             const column = index % 3;
@@ -106,8 +113,8 @@ export const TestimonialsSection = (): JSX.Element => {
                 viewport={{ once: true, margin: "-100px" }}
               >
                 <Card
-                  className="bg-[#E0E6FA]/10 w-[344px] lg:w-full rounded-[30px] shadow-[-10px_2px_21px_#00000012,-38px_6px_39px_#0000000f,-86px_14px_52px_#0000000a,-153px_24px_62px_#00000003,-238px_38px_68px_transparent] backdrop-blur-[11px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(11px)_brightness(100%)] border-0"
-                >                  <CardContent className="flex flex-col items-start gap-6 p-6">
+                  className="bg-[#E0E6FA]/10 w-full sm:w-[344px] lg:w-full rounded-[30px] shadow-[-10px_2px_21px_#00000012,-38px_6px_39px_#0000000f,-86px_14px_52px_#0000000a,-153px_24px_62px_#00000003,-238px_38px_68px_transparent] backdrop-blur-[11px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(11px)_brightness(100%)] border-0"
+                >                  <CardContent className="flex flex-col items-start gap-6 pt-6 px-6 pb-12 sm:pb-6">
                     <img className="w-10 h-10" alt={card.title} src={card.icon} />
 
                     <div className="flex flex-col gap-4 w-full">

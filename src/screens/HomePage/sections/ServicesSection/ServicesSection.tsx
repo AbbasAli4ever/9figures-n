@@ -36,12 +36,12 @@ const testimonialData = [
 
 export const ServicesSection = (): JSX.Element => {
   return (
-    <section className="flex  flex-col xl:flex-row items-center gap-8 px-[100px] py-[150px] w-full">
-      <Card className="flex flex-col w-[330px] xl:w-full h-[475px] items-start gap-[100px] p-6 flex-1 rounded-[30px] border border-solid border-[#374467] bg-transparent">
-        <CardContent className="p-0 w-full h-full flex flex-col gap-[100px]">
+    <section className="flex flex-col xl:flex-row items-center gap-4 sm:gap-8 relative z-10 px-4 sm:px-[100px] py-[40px] sm:py-[150px] w-full">
+      <Card className="flex flex-col w-full sm:w-[330px] xl:w-full h-[475px] items-start gap-[100px] px-6 py-6 flex-1 rounded-[30px] border border-solid border-[#374467] bg-transparent">
+        <CardContent className="p-0 w-full h-full flex flex-col gap-[50px]">
           <img className="w-[156px] h-9" alt="Group" src="/group-4-1-1.png" />
 
-          <div className="w-[257px] [font-family:'Lato',Helvetica] font-normal text-transparent text-[44px] tracking-[0] leading-[44px]">
+          <div className="w-[277px] sm:w-[257px] [font-family:'Lato',Helvetica] font-normal text-transparent text-[44px] tracking-[0] leading-[44px]">
             <span className="font-bold text-white leading-[48.4px]">
               What Founders Say About{" "}
             </span>
@@ -52,11 +52,17 @@ export const ServicesSection = (): JSX.Element => {
           </div>
         </CardContent>
       </Card>
-
+ <div
+          className="absolute hidden sm:block right-[200px] -bottom-[1200px] rotate-45 h-[2000px] w-[400px] blur-[200px] -z-999"
+          style={{
+            background:
+              "radial-gradient(circle, rgba(26,75,145,1) 0%, rgba(2,22,57,0) 70%)",
+          }}
+        ></div>
       {testimonialData.map((testimonial, index) => (
         <Card
           key={index}
-          className="flex flex-col w-[330px] xl:w-full h-[475px] items-start justify-between p-6 flex-1 bg-headings rounded-[30px] border-0"
+          className="flex flex-col gap-10 sm:gap-0 z-10 w-full sm:w-[330px] xl:w-full h-[475px] items-start justify-between p-6 flex-1 bg-headings rounded-[30px] border-0"
         >
           <CardContent className="p-0 w-full flex flex-col gap-2">
             <img
@@ -65,7 +71,7 @@ export const ServicesSection = (): JSX.Element => {
               src={testimonial.stars}
             />
 
-            <p className="font-[Outfit] font-normal text-[#E0E6FA] text-[16px] tracking-[0] leading-[23.8px] mb-4">
+            <p className="font-[Outfit] font-normal text-[#E0E6FA] text-[14px] sm:text-[16px] tracking-[0] leading-[23.8px] mb-4">
               {testimonial.text}
             </p>
           </CardContent>

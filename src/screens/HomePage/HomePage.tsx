@@ -54,13 +54,13 @@ export const HomePage = (): JSX.Element => {
       <main className="flex flex-col w-full items-center relative pt-20">
         <IntroSection />
       
-          <div className="flex justify-center w-full bg-[linear-gradient(180deg,rgba(2,22,57,1)_0%,rgba(22,73,123,1)_50%,rgba(15,34,70,1)_91%,rgba(14,28,59,1)_94%,rgba(12,17,42,1)_100%),linear-gradient(0deg,rgba(255,255,255,1)_0%,rgba(255,255,255,1)_100%)] pb-[120px]">
+          <div className="flex justify-center w-full bg-[linear-gradient(180deg,rgba(2,22,57,1)_0%,rgba(22,73,123,1)_50%,rgba(15,34,70,1)_91%,rgba(14,28,59,1)_94%,rgba(12,17,42,1)_100%)] pb-[120px]">
 
         
           <section className="flex flex-col items-center justify-center gap-12 lg:px-14 relative self-stretch w-[1440px] ">
           
             <img
-              className="absolute bottom-[-39px] right-[303px] md:bottom-[-39px] md:right-[543px]  lg:top-[91px] lg:right-[15px] xl:right-[1px] w-[80px] h-[100px] lg:w-[269px] lg:h-[327px]"
+              className="absolute left-[-45px] right-auto sm:left-auto sm:right-[-100px] bottom-[-100px] sm:bottom-[-100px] md:bottom-[-39px] md:right-[543px]  lg:top-[91px] lg:right-[15px] xl:right-[1px] w-[180px] h-[220px] lg:w-[269px] lg:h-[327px]"
               alt="Element illustration blue"
               src="/3d-illustration-blue-shape-fantastic-shape-simple-geometric-shap.png"
             />
@@ -70,7 +70,7 @@ export const HomePage = (): JSX.Element => {
               <div className="absolute w-[55.56%] h-[55.56%] top-[22.22%] left-[22.22%] bg-x-5e-6277 rounded-[10px]" />
             </div> */}
 
-            <div className="relative self-stretch w-full h-[73px] px-20" />
+            <div className="relative self-stretch w-full h-[20px] sm:h-[73px] px-20" />
             {/* WRAPPER TO ENABLE STAGGER ON SCROLL */}
             <motion.div
               initial="hidden"
@@ -87,7 +87,7 @@ export const HomePage = (): JSX.Element => {
             >
               {/* SCROLL SLIDE-UP HEADING */}
               <motion.h1
-                className="font-bold text-[#dfe5f9] text-[24px] lg:text-[66px] text-center mb-[50px]"
+                className="font-bold text-[#dfe5f9] text-[20px] sm:text-[24px] lg:text-[66px] text-center mb-[10px] sm:mb-[50px]"
                 variants={{
                   hidden: { y: 60, opacity: 0 },
                   show: { y: 0, opacity: 1 },
@@ -108,10 +108,10 @@ export const HomePage = (): JSX.Element => {
             <img
               className="
     absolute
-    w-[80px] h-[100px] 
-    top-[153px] right-[40px]
+    w-[180px] h-[220px] 
+    top-[-20px] sm:top-[153px] -right-[60px] sm:right-[40px]
     md:top-[145px] md:right-[151px]
-    md:w-[100px] md:h-[120px]
+
     lg:w-[269px] lg:h-[327px]
     xl:w-[269px] xl:h-[327px]
     lg:top-[1020px] lg:right-[757px]
@@ -123,14 +123,14 @@ export const HomePage = (): JSX.Element => {
             
           </section>
   </div>
-    <div className=" w-[1440px] ">
+    <div className="w-full max-w-[1440px] ">
           <FeaturesSection />
 
-          <div className="relative self-stretch w-full h-[150px]" />
+          <div className="relative self-stretch w-full h-0 sm:h-[150px]" />
 
           <GallerySection />
 
-          <div className="relative self-stretch w-full h-[150px]" />
+          <div className="relative self-stretch w-full h-0 sm:h-[150px]" />
 
           <HeroSection />
 

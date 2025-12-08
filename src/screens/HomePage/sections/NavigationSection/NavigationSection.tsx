@@ -4,11 +4,6 @@ import { Button } from "../../../../components/ui/button";
 import { Card, CardContent } from "../../../../components/ui/card";
 import { motion, useAnimation, useInView } from "framer-motion";
 
-const numberScrollData1 = ["1", "2", "3", "4", "56", "7", "8", "9"];
-const numberScrollData2 = ["4", "56", "7", "8"];
-const numberScrollData3 = ["56", "7"];
-const numberScrollData4 = ["4", "56", "7", "8"];
-const numberScrollData5 = ["0", "1", "2", "3", "4", "56", "7", "8", "9"];
 
 export const NavigationSection = (): JSX.Element => {
   const ref = useRef<HTMLDivElement>(null);
@@ -20,24 +15,35 @@ export const NavigationSection = (): JSX.Element => {
     else controls.start({ opacity: 0, y: 20 });
   }, [isInView, controls]);
   return (
-    <section className="flex flex-col items-center justify-center gap-4 lg:gap-12 px-[100px] py-[150px] w-full">
-       
-      <div className="flex flex-col w-full max-w-[960px] text-center items-center gap-8 " ref={ref}>
+    <section className="flex flex-col relative items-center justify-center gap-0 sm:gap-4 lg:gap-12 px-0 sm:px-[100px] py-[70px] sm:py-[150px] w-full">
+       <div className="absolute block sm:hidden right-[-150px] top-[100px] h-[400px] w-[400px] blur-[70px] -z-999"
+       style={{ background: "radial-gradient(circle, rgba(26,75,145,1) 0%, rgba(2,22,57,0) 70%)" }}>
+  </div>
+      <div
+        className="flex flex-col w-full max-w-[960px] text-center items-center gap-0 sm:gap-8 z-10 "
+        ref={ref}
+      >
         <motion.h1
           initial={{ opacity: 0, y: 20 }}
           animate={controls}
           transition={{ duration: 0.8 }}
-          className="text-[22px] md:text-[40px] lg:text-[66px] font-bold text-[#c4c7d9] leading-0 lg:leading-[72.6px] font-[Outfit]  "
+          className="text-[22px] md:text-[40px] lg:text-[66px] font-bold text-[#c4c7d9] leading-[25px] lg:leading-[72.6px] font-[Outfit]  "
         >
-          Having a Full-Stack<br />
-          <span className="font-normal italic text-[#ffdd00] font-[Playfair]">Creative</span>  Team.. Without Any of  <br />
-          <span className="text-[22px] md:text-[40px] lg:text-[66px] font-bold text-[#c4c7d9] leading-0 lg:leading-[72.6px]">the Downsides, just imagine</span>
+          Having a Full-Stack
+          <br />
+          <span className="font-normal italic text-[#ffdd00] font-[Playfair]">
+            Creative
+          </span>{" "}
+           Team.. Without Any of <br />
+          <span className="text-[22px] md:text-[40px] lg:text-[66px] font-bold text-[#c4c7d9] leading-0 lg:leading-[72.6px]">
+            the Downsides, just imagine
+          </span>
         </motion.h1>
         <div className="flex flex-col items-center gap-4 w-full" />
       </div>
 
-      <div className="flex flex-col xl:flex-row gap-8 ml-4">
-        <div className="flex flex-col gap-8">
+      <div className="flex flex-col xl:flex-row gap-4 sm:gap-8 ml-0 ">
+        <div className="flex flex-col justify-center items-center sm:justify-start sm:items-start gap-2 sm:gap-14 px-8 sm:px-0">
           <Card
             className="
     rounded-[30px] border-0 bg-transparent shadow-none
@@ -49,14 +55,14 @@ export const NavigationSection = (): JSX.Element => {
             <CardContent
               className="
       flex flex-col gap-4
-      p-4 sm:p-5 md:p-6
+      px-0 py-4 sm:py-6
     "
             >
-              <div className="flex flex-col gap-3 sm:gap-4 ml-4 lg:ml-0 font-[Outfit]">
+              <div className="flex flex-col gap-3 sm:gap-4 ml-0 lg:ml-0 font-[Outfit] z-10">
                 <h2
                   className="
           font-h4-CARD font-[number:var(--h4-CARD-font-weight)]
-          text-[20px]
+          text-[17px]
           md:text-[30px]
           
           text-dart-contentc5c8da
@@ -65,10 +71,11 @@ export const NavigationSection = (): JSX.Element => {
           tracking-[var(--h4-CARD-letter-spacing)]
           leading-[var(--h4-CARD-line-height)]
           [font-style:var(--h4-CARD-font-style)]
-          text-balance
+          w-[350px] sm:w-[400px]
         "
                 >
-                  Videos, Designs, Copy. Zero time from you, all the results from us.
+                  Videos, Designs, Copy. Zero time from you, all the results
+                  from us.
                 </h2>
 
                 <p
@@ -83,15 +90,15 @@ export const NavigationSection = (): JSX.Element => {
           [font-style:var(--p3-font-style)]
         "
                 >
-                  NineFigures test creatives, analyze performance, generate ideas,
-                  write scripts, source talent, secure locations, shoot, edit—
-                  everything bundled into one streamlined creative engine.
+                  NineFigures test creatives, analyze performance, generate
+                  ideas, write scripts, source talent, secure locations, shoot,
+                  edit— everything bundled into one streamlined creative engine.
                 </p>
               </div>
 
               <Button
                 className="
-        mt-1 ml-4 lg:ml-0
+        mt-1 ml-0 lg:ml-0
          w-[226.41px] lg:w-full
         h-[50.77px]
         bg-e-9c-9-8e
@@ -99,10 +106,10 @@ export const NavigationSection = (): JSX.Element => {
         shadow-[4.06px_4.06px_0px_#ffffff]
         hover:bg-e-9c-9-8e/90
         border-0
-        sm:self-start
+        sm:self-start z-10
       "
               >
-                <div className="flex items-center justify-center sm:justify-start gap-[12.18px]">
+                <div className="flex items-center justify-start sm:justify-start gap-[12.18px]">
                   <span className="text-[16px] md:text-[18.3px] tracking-[-0.91px] [font-family:'Figtree',Helvetica] font-medium text-black leading-[normal]">
                     Scale Up Call
                   </span>
@@ -112,8 +119,7 @@ export const NavigationSection = (): JSX.Element => {
             </CardContent>
           </Card>
 
-
-          <Card className="ml-4 lg:ml-0 w-[330px] md:[400px] h-[150px] lg:h-[179px]  lg:w-[392px] rounded-[30px] border-0 shadow-[5px_2px_12px_#0000001a,20px_8px_22px_#00000017,45px_19px_29px_#0000000d,80px_34px_35px_#00000003,125px_53px_38px_transparent] bg-[linear-gradient(153deg,rgba(56,69,104,1)_0%,rgba(26,75,145,1)_100%)]">
+          <Card className="ml-0 lg:ml-0 w-full md:[400px] h-[150px] lg:h-[179px]  lg:w-[392px] rounded-[30px] border-0 shadow-[5px_2px_12px_#0000001a,20px_8px_22px_#00000017,45px_19px_29px_#0000000d,80px_34px_35px_#00000003,125px_53px_38px_transparent] bg-[linear-gradient(153deg,rgba(56,69,104,1)_0%,rgba(26,75,145,1)_100%)]">
             <CardContent className="flex flex-row items-center justify-between p-8 h-full gap-4">
               {/* TEXT LEFT */}
               <div className="flex flex-col gap-1">
@@ -133,13 +139,12 @@ export const NavigationSection = (): JSX.Element => {
               />
             </CardContent>
           </Card>
-
         </div>
 
-        <div className="flex">
+        <div className="flex px-8 sm:px-0">
           <video
-            className="w-[392px] h-[500px] rounded-[30px] object-cover"
-            src="/girl.mp4"      // replace with actual video file
+            className="w-full sm:w-[392px] h-[500px] rounded-[30px] object-cover"
+            src="/girl.mp4" // replace with actual video file
             autoPlay
             loop
             muted
@@ -147,53 +152,17 @@ export const NavigationSection = (): JSX.Element => {
           />
         </div>
 
-        <div className="flex flex-col gap-8 ">
-          <Card className="p-[0.5rem] flex-1 w-[330px] lg:w-[392px]  ml-4 lg:ml-0 rounded-[30px] border-0 shadow-[5px_2px_12px_#0000001a,20px_8px_22px_#00000017,45px_19px_29px_#0000000d,80px_34px_35px_#00000003,125px_53px_38px_transparent] bg-[linear-gradient(153deg,rgba(56,69,104,1)_0%,rgba(26,75,145,1)_100%)]">
-            <CardContent className="flex flex-row items-center justify-between gap-2 ">
+        <div className="flex flex-col gap-4 sm:gap-8 px-8 sm:px-0">
+          <Card className="ml-0 lg:ml-0 w-full block sm:flex sm:flex-1 md:w-[400px] h-[150px] lg:h-[179px]  lg:w-[392px] rounded-[30px] border-0 shadow-[5px_2px_12px_#0000001a,20px_8px_22px_#00000017,45px_19px_29px_#0000000d,80px_34px_35px_#00000003,125px_53px_38px_transparent] bg-[linear-gradient(153deg,rgba(56,69,104,1)_0%,rgba(26,75,145,1)_100%)]">
+            <CardContent className="flex flex-row items-center justify-between p-8 h-full ">
               {/* TEXT LEFT */}
-              <div className="flex flex-col w-full sm:w-[233px]">
-                <div className="inline-flex items-center">
+              <div className="flex flex-col w-full sm:w-[220px]">
+                <div className="flex items-center">
                   <div className="[font-family:'Unbounded',Helvetica] font-medium text-e-9c-9-8e text-[30px] lg:text-[44px] tracking-[0] leading-[52px] whitespace-nowrap">
-                    $
+                    $1.4M
                   </div>
 
-                  <div className="inline-flex items-center">
-                    <div className="w-9 h-[52px] overflow-hidden">
-                      <div className="inline-flex flex-col gap-3">
-                        {numberScrollData1.map((num, index) => (
-                          <div
-                            key={index}
-                            className={`w-9 [font-family:'Unbounded',Helvetica] font-medium text-e-9c-9-8e text-[30px] lg:text-[44px] text-center tracking-[0] leading-[52px] ${index === 0 ? "mt-[-1.00px]" : ""
-                              }`}
-                          >
-                            {num}
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-
-                    <div className="-ml-0.5 [font-family:'Unbounded',Helvetica] font-medium text-e-9c-9-8e text-[30px] lg:text-[44px] tracking-[0] leading-[52px]">
-                      .
-                    </div>
-
-                    <div className="w-9 h-[52px] -ml-0.5 overflow-hidden">
-                      <div className="inline-flex flex-col gap-3">
-                        {numberScrollData2.map((num, index) => (
-                          <div
-                            key={index}
-                            className={`w-9 [font-family:'Unbounded',Helvetica] font-medium text-e-9c-9-8e text-[30px] lg:text-[44px] text-center tracking-[0] leading-[52px] ${index === 0 ? "mt-[-1.00px]" : ""
-                              }`}
-                          >
-                            {num}
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-
-                    <div className="-ml-0.5 [font-family:'Unbounded',Helvetica] font-medium text-e-9c-9-8e text-[30px] lg:text-[44px] tracking-[0] leading-[52px]">
-                      M
-                    </div>
-                  </div>
+                  
                 </div>
 
                 <div className="[font-family:'Outfit',Helvetica] font-medium text-dart-contente0e6fa text-sm tracking-[0] leading-[16.8px]">
@@ -203,104 +172,37 @@ export const NavigationSection = (): JSX.Element => {
 
               {/* IMAGE RIGHT */}
               <img
-                className="w-[114px] h-[147px] shrink-0"
+                className="w-[80px] sm:w-[114px] h-[100px] sm:h-[147px]"
                 alt="Image"
                 src="/image-10.png"
               />
             </CardContent>
           </Card>
-
-
-          <Card className="flex-1 w-[330px] lg:w-[392px]  ml-4 lg:ml-0 rounded-[30px] border-0 shadow-[5px_2px_12px_#0000001a,20px_8px_22px_#00000017,45px_19px_29px_#0000000d,80px_34px_35px_#00000003,125px_53px_38px_transparent] bg-[linear-gradient(153deg,rgba(56,69,104,1)_0%,rgba(26,75,145,1)_100%)]">
-            <CardContent className="p-[1rem] flex flex-row items-center justify-between gap-2  ">
+          <Card className="ml-0 lg:ml-0 w-full block sm:flex sm:flex-1 md:w-[400px] h-[150px] lg:h-[179px]  lg:w-[392px] rounded-[30px] border-0 shadow-[5px_2px_12px_#0000001a,20px_8px_22px_#00000017,45px_19px_29px_#0000000d,80px_34px_35px_#00000003,125px_53px_38px_transparent] bg-[linear-gradient(153deg,rgba(56,69,104,1)_0%,rgba(26,75,145,1)_100%)]">
+            <CardContent className="flex flex-row items-center justify-between p-8 h-full ">
               {/* TEXT LEFT */}
-              <div className="flex flex-col w-full sm:w-[233px]">
-                <div className="inline-flex items-center">
-                  <div className="w-9 h-[52px] overflow-hidden">
-                    <div className="inline-flex flex-col gap-3 ">
-                      {numberScrollData1.map((num, index) => (
-                        <div
-                          key={index}
-                          className={`w-9 [font-family:'Unbounded',Helvetica] font-medium text-e-9c-9-8e text-[30px] lg:text-[44px] text-center tracking-[0] leading-[52px] ${index === 0 ? "mt-[-1.00px]" : ""
-                            }`}
-                        >
-                          {num}
-                        </div>
-                      ))}
-                    </div>
+              <div className="flex flex-col w-full sm:w-[220px]">
+                <div className="flex items-center">
+                  <div className="[font-family:'Unbounded',Helvetica] font-medium text-e-9c-9-8e text-[30px] lg:text-[44px] tracking-[0] leading-[52px] whitespace-nowrap">
+                    145640
                   </div>
 
-                  <div className="w-9 h-[52px] -ml-0.5 overflow-hidden">
-                    <div className="inline-flex flex-col gap-3">
-                      {numberScrollData2.map((num, index) => (
-                        <div
-                          key={index}
-                          className={`w-9 [font-family:'Unbounded',Helvetica] font-medium text-e-9c-9-8e text-[30px] lg:text-[44px] text-center tracking-[0] leading-[52px] ${index === 0 ? "mt-[-1.00px]" : ""
-                            }`}
-                        >
-                          {num}
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-
-                  <div className="w-9 h-[52px] -ml-0.5 overflow-hidden">
-                    <div className="inline-flex flex-col gap-3">
-                      {numberScrollData3.map((num, index) => (
-                        <div
-                          key={index}
-                          className={`w-9 [font-family:'Unbounded',Helvetica] font-medium text-e-9c-9-8e text-[30px] lg:text-[44px] text-center tracking-[0] leading-[52px] ${index === 0 ? "mt-[-1.00px]" : ""
-                            }`}
-                        >
-                          {num}
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-
-                  <div className="w-9 h-[52px] -ml-0.5 overflow-hidden">
-                    <div className="inline-flex flex-col gap-3">
-                      {numberScrollData4.map((num, index) => (
-                        <div
-                          key={index}
-                          className={`w-9 [font-family:'Unbounded',Helvetica] font-medium text-e-9c-9-8e text-[30px] lg:text-[44px] text-center tracking-[0] leading-[52px] ${index === 0 ? "mt-[-1.00px]" : ""
-                            }`}
-                        >
-                          {num}
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-
-                  <div className="w-9 h-[52px] -ml-0.5 overflow-hidden">
-                    <div className="inline-flex flex-col gap-3">
-                      {numberScrollData5.map((num, index) => (
-                        <div
-                          key={index}
-                          className={`w-9 [font-family:'Unbounded',Helvetica] font-medium text-e-9c-9-8e text-[30px] lg:text-[44px] text-center tracking-[0] leading-[52px] ${index === 0 ? "mt-[-1.00px]" : ""
-                            }`}
-                        >
-                          {num}
-                        </div>
-                      ))}
-                    </div>
-                  </div>
+                  
                 </div>
 
-                <div className="text-sm leading-[16.8px] [font-family:'Outfit',Helvetica] font-medium text-dart-contente0e6fa tracking-[0] pl-3 lg:pl-0">
-                  Creatives Produced Since 2020
+                <div className="[font-family:'Outfit',Helvetica] font-medium text-dart-contente0e6fa text-sm tracking-[0] leading-[16.8px]">
+                  Creative Produced Since 2020
                 </div>
               </div>
 
               {/* IMAGE RIGHT */}
               <img
-                className="w-[133px] h-36 shrink-0 pr-2"
+                className="w-[80px] sm:w-[114px] h-[90px] sm:h-[147px]"
                 alt="Image"
                 src="/image-11.png"
               />
             </CardContent>
           </Card>
-
         </div>
       </div>
     </section>

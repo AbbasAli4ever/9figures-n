@@ -15,24 +15,41 @@ const galleryItems = [
     bgColor: "bg-[#4187fb]",
     textColor: "text-[#E0E6FA]",
     image: "/group-691314586-107da02c-a9e4-440c-a29c-f2f5e292e67e-1.png",
+    titleColor: "text-white",
+    CardBGColor: "bg-[#609cff]",
   },
   {
     id: 2,
     title: "Media Buying,\nOptimized",
     description:
       "A numbers game based on creatives. Seamless processes for communication between creatives and ad buyers.",
-    bgColor: "bg-[#313b6e]",
-    textColor: "text-[#c5c8da]",
+    bgColor: "bg-[#FCBD31]",
+    textColor: "text-[#48494B]",
     image: "/group-691314586-107da02c-a9e4-440c-a29c-f2f5e292e67e-1-1.png",
+    titleColor: "text-black",
+    CardBGColor: "bg-[#FDF0AC]",
   },
   {
     id: 3,
     title: "Creatives,\nProduced",
     description:
       "Forget scripting, briefing, management, reviewals. We take care of everything.",
-    bgColor: "bg-[#4c5890]",
+    bgColor: "bg-[#f85420]",
     textColor: "text-[#e0e6fa]",
     image: "/group-691314586-107da02c-a9e4-440c-a29c-f2f5e292e67e-1-2.png",
+    titleColor: "text-white",
+    CardBGColor: "bg-[#fb926e]",
+  },
+  {
+    id: 4,
+    title: "Email\nMarketing, Sorted",
+    description:
+      "Email strategy, automations, campaigns, email copy & design -- all focused on generating more revenue.",
+    bgColor: "bg-[#823be7]",
+    textColor: "text-[#e0e6fa]",
+    image: "/group-691314586-107da02c-a9e4-440c-a29c-f2f5e292e67e-1-3.png",
+    titleColor: "text-white",
+    CardBGColor: "bg-[#b386f4]",
   },
 ];
 
@@ -84,24 +101,24 @@ export const GallerySection = () => {
   return (
     <section 
       ref={sectionRef}
-      className="relative w-full"
+      className="relative w-full -mt-[120px] sm:mt-[100px]"
       style={{ height: `${(galleryItems.length + 1) * 100}vh` }}
     >
    
      <div 
   ref={headingRef}
-  className="absolute top-[-93px] left-0 right-0 flex justify-center px-4 z-10"
+  className="absolute top-[200px] sm:top-[-183px] left-0 right-0 flex justify-center px-4 z-10"
 >
   <div className="flex flex-col w-full max-w-[340px] sm:max-w-[500px] md:max-w-[600px] lg:max-w-[672px] items-center gap-3 sm:gap-4 ">
     <h2
-      className="self-stretch font-normal text-transparent text-[24px] sm:text-[28px] md:text-[30px] lg:text-[33px] text-center tracking-[0] leading-[28px] sm:leading-[30px] md:leading-[32px] lg:leading-[33px]"
+      className="self-stretch font-normal text-transparent text-[24px] sm:text-[28px] md:text-[30px] lg:text-[66px] text-center tracking-[0] leading-[30px] sm:leading-[30px] md:leading-[32px] lg:leading-[63px]"
       style={{ fontFamily: "'Outfit', Helvetica" }}
     >
-      <span className="font-bold text-white text-[66px] leading-[110px] ">Full </span>
-      <span className="font-semibold text-[66px] italic text-[#ffdd00] " style={{ fontFamily: "'Playfair Display', Helvetica" }}>
-        Circle <br/>
+      <span className="font-bold text-white  ">Full </span>
+      <span className="font-semibold  italic text-[#ffdd00] " style={{ fontFamily: "'Playfair Display', Helvetica" }}>
+        Circle <br className="hidden sm:block"/>
       </span>
-      <span className="font-bold text-[66px] text-white "> Performance</span>
+      <span className="font-bold  text-white "> Performance</span>
     </h2>
 
     <p
@@ -197,7 +214,7 @@ const StackedCard = ({ item, index, total, sectionRef, isSticky, hasFinished }: 
       }}
     >
       <Card
-        className={`${item.bgColor} w-full max-w-[340px] h-[520px] sm:max-w-[480px] sm:h-[560px] md:max-w-[700px] md:h-[420px] lg:max-w-[1200px] lg:h-[550px] xl:h-[596px] px-6 py-8 sm:px-8 sm:py-10 md:px-12 md:py-10 lg:px-20 lg:py-12 rounded-[24px] sm:rounded-[32px] lg:rounded-[50px] border-0 overflow-hidden relative shadow-2xl`}
+        className={`${item.bgColor} w-full max-w-[340px] h-[250px] sm:max-w-[480px] sm:h-[560px] md:max-w-[700px] md:h-[420px] lg:max-w-[1200px] lg:h-[550px] xl:h-[596px] px-6 py-8 sm:px-8 sm:py-10 md:px-12 md:py-10 lg:px-20 lg:py-12 rounded-[24px] sm:rounded-[32px] lg:rounded-[50px] border-0 overflow-hidden relative shadow-2xl`}
       >
         <CardContent className="p-0 flex flex-col md:flex-row items-start md:items-center gap-4 md:gap-8 lg:gap-[32px] h-full relative">
           
@@ -212,13 +229,13 @@ const StackedCard = ({ item, index, total, sectionRef, isSticky, hasFinished }: 
           <div className="flex flex-col items-start w-full md:w-[55%] lg:w-[484px] gap-4 sm:gap-6 lg:gap-12 relative z-10">
             <div className="flex flex-col items-start w-full gap-3 sm:gap-4 lg:gap-6">
               <h3 
-                className="w-full font-bold text-[#FFFFFF] tracking-[0] whitespace-pre-line text-[28px] sm:text-[36px] md:text-[38px] lg:text-[48px] leading-[32px] sm:leading-[40px] md:leading-[42px] lg:leading-[54px]"
+                className={`w-full ${item.titleColor} font-bold text-[#FFFFFF] tracking-[0] whitespace-pre-line text-[22px] sm:text-[36px] md:text-[38px] lg:text-[48px] leading-[22px] sm:leading-[40px] md:leading-[42px] lg:leading-[54px]`}
                 style={{ fontFamily: "'Outfit', Helvetica" }}
               >
                 {item.title}
               </h3>
               <p
-                className={`w-full font-normal tracking-[0] ${item.textColor} text-[13px] sm:text-[15px] md:text-[16px] lg:text-[20px] leading-[18px] sm:leading-[22px] md:leading-[24px] lg:leading-[28px]`}
+                className={`w-[50%] sm:w-full font-normal tracking-[0] ${item.textColor} text-[13px] sm:text-[15px] md:text-[16px] lg:text-[20px] leading-[18px] sm:leading-[22px] md:leading-[24px] lg:leading-[28px]`}
                 style={{ fontFamily: "'Outfit', Helvetica" }}
               >
                 {item.description}
@@ -235,11 +252,11 @@ const StackedCard = ({ item, index, total, sectionRef, isSticky, hasFinished }: 
 
           
           <div
-            className="flex flex-col items-start bg-white shadow-[0px_0px_30px_rgba(7,42,63,0.2)] sm:shadow-[0px_0px_40px_rgba(7,42,63,0.2)] lg:shadow-[0px_0px_80px_rgba(7,42,63,0.2)] absolute w-[160px] sm:w-[200px] md:w-[240px] lg:w-[480px] xl:w-[589px] gap-[6px] sm:gap-[8px] lg:gap-[12px] p-[6px] sm:p-[8px] lg:p-[15px] bottom-[-30px] right-[-30px] sm:bottom-[-35px] sm:right-[-35px] md:bottom-[-20px] lg:bottom-[38px] md:right-[-40px] lg:top-[153px] lg:left-auto lg:right-[60px] xl:left-[664px] rounded-[10px] sm:rounded-[12px] lg:rounded-[18px] rotate-[-8deg] sm:rotate-[-10deg] lg:rotate-[-15deg]"
+            className={`flex flex-col items-start ${item.CardBGColor} shadow-[0px_0px_30px_rgba(7,42,63,0.2)] sm:shadow-[0px_0px_40px_rgba(7,42,63,0.2)] lg:shadow-[0px_0px_80px_rgba(7,42,63,0.2)] absolute w-[160px] sm:w-[200px] md:w-[240px] lg:w-[480px] xl:w-[589px] gap-[6px] sm:gap-[8px] lg:gap-[12px] p-[6px] sm:p-[8px] lg:p-[15px] bottom-[-30px] right-[-30px] sm:bottom-[-35px] sm:right-[-35px] md:bottom-[-20px] lg:bottom-[48px] md:right-[-40px] lg:top-[153px] lg:left-auto lg:right-[60px] xl:-right-[94px] xl:left-auto rounded-[10px] sm:rounded-[12px] lg:rounded-[18px] rotate-[-8deg] sm:rotate-[-10deg] lg:rotate-[-15deg]`}
           >
-            <div className="relative w-full overflow-hidden h-[120px] sm:h-[150px] md:h-[180px] lg:h-[260px] xl:h-[316px] rounded-[6px] sm:rounded-[8px] lg:rounded-[12px]">
+            <div className="relative bg-white w-full overflow-hidden h-[120px] sm:h-[150px] md:h-[180px] lg:h-[260px] xl:h-[316px] rounded-[6px] sm:rounded-[8px] lg:rounded-[12px]">
               <img
-                className="absolute top-0 left-0 w-full h-full object-cover"
+                className="absolute top-0 left-0 w-full h-full object-fit"
                 alt={`Gallery item ${item.id}`}
                 src={item.image}
               />

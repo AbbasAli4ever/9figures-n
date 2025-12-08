@@ -16,43 +16,34 @@ export const IntroSection = (): JSX.Element => {
 
   const decorativeCardsLeft = [
     {
-      className:
-        "top-[20%] md:top-[25%] w-full lg:top-[28%] left-[2%] sm:left-[3%] md:left-[5%] lg:left-[1%]",
+      className: "top-[25%] md:top-[25%] lg:top-[12%] -left-[8%] sm:left-[0%] w-[90px] sm:w-[200px] md:w-[220px] lg:w-[240px] xl:w-auto h-auto",
       offsetX: -300,
-      rotate: 45,
-      opacity: 0.5,
-      imageClassName: "top-[-46px] -left-7 w-full  h-[285px] -rotate-45",
+      rotate: -45,
+      opacity: 1,
       imageSrc: "/cardl1.png",
     },
     {
-      className:
-        "top-[45%] md:top-[48%] lg:top-[47%] left-[1%] sm:left-[2%] md:left-[4%] lg:-left-[0.5%]",
+      className: "top-[40%] md:top-[48%] lg:top-[35%] -left-[8%] sm:left-[0%] w-[90px] sm:w-[200px] md:w-[220px] lg:w-[240px] xl:w-auto h-auto",
       offsetX: -350,
-      rotate: -45,
+      rotate: 45,
       opacity: 1,
-      imageClassName: "top-[-21px] left-[-7px] w-full h-[291px] rotate-45",
       imageSrc: "/cardl2.png",
     },
   ];
 
   const decorativeCardsRight = [
     {
-      className:
-        "top-[20%] md:top-[25%] lg:top-[29%] right-[2%] sm:right-[3%] md:right-[5%] lg:right-[1%]",
+      className: "top-[25%] md:top-[25%] lg:top-[9%] -right-[8%] sm:right-[0%] w-[90px] sm:w-[200px] md:w-[220px] lg:w-[240px] xl:w-auto h-auto",
       offsetX: 350,
       rotate: 30,
-      opacity: 0.4,
-      imageClassName: "top-[-31px] -left-10 w-full h-[285px] rotate-[-30deg]",
-      imageSrc: "/cardr1.png ",
+      opacity: 1,
+      imageSrc: "/cardr1.png",
     },
     {
-      className:
-        "top-[45%] md:top-[48%] lg:top-[50%] right-[1%] sm:right-[2%] md:right-[4%] lg:right-[0.5%]",
+      className: "top-[40%] md:top-[48%] lg:top-[30%] -right-[8%] sm:right-[0%] w-[90px] sm:w-[200px] md:w-[220px] lg:w-[240px] xl:w-auto h-auto",
       offsetX: 400,
       rotate: -22,
       opacity: 1,
-      imageClassName:
-        "top-[-39px] left-[-31px] w-full h-[274px] rotate-[22deg]",
       imageSrc: "/cardr2.png",
     },
   ];
@@ -81,7 +72,7 @@ export const IntroSection = (): JSX.Element => {
       initial="hidden"
       animate="show"
       variants={staggerParent}
-      className="relative w-full h-[824px] bg-[#0c112a] overflow-hidden"
+      className="relative w-full h-[460px] sm:h-[875px] bg-[#0c112a] overflow-hidden"
     >
       {/* ====================================================== */}
       {/* 🔥 INTRO SPLASH – ONLY SHOWS LOGO FOR 1 SECOND */}
@@ -131,53 +122,41 @@ export const IntroSection = (): JSX.Element => {
                 src={image.src}
               />
             ))}
-          </div>
+          </div> 
 
           {/* BACKGROUND MASK */}
           <img
-            className="absolute bottom-0 w-full h-[1024px]"
+            className="absolute bottom-0 left-1/2 -translate-x-1/2 w-full h-[500px] sm:h-[1024px]"
             alt="Mask group"
             src="/mask-group.png"
           />
 
           {/* LEFT DECORATIVE CARDS */}
           {decorativeCardsLeft.map((card, index) => (
-            <motion.div
+            <motion.img
               key={`left-${index}`}
               initial={{ x: card.offsetX, opacity: 0 }}
               animate={{ x: 0, opacity: card.opacity }}
               transition={{ duration: 1.3, ease: "easeOut" }}
-              className={`flex-col w-[120px] sm:w-[150px] md:w-[180px] lg:w-[216px] gap-2 p-2.5 flex items-start absolute ${card.className}`}
-              style={{ rotate: card.rotate }}
-            >
-              <div className="relative self-stretch w-full h-[120px] sm:h-[150px] md:h-[180px] lg:h-[216px] rounded-lg overflow-hidden">
-                <img
-                  className={`absolute object-cover ${card.imageClassName}`}
-                  src={card.imageSrc}
-                  alt="Decor Left"
-                />
-              </div>
-            </motion.div>
+              className={`absolute rounded-xl  ${card.className}`}
+              style={{ transform: `rotate(${card.rotate}deg)` }}
+              src={card.imageSrc}
+              alt="Decor Left"
+            />
           ))}
 
           {/* RIGHT DECORATIVE CARDS */}
           {decorativeCardsRight.map((card, index) => (
-            <motion.div
+            <motion.img
               key={`right-${index}`}
               initial={{ x: card.offsetX, opacity: 0 }}
               animate={{ x: 0, opacity: card.opacity }}
               transition={{ duration: 1.3, ease: "easeOut" }}
-              className={`flex-col w-[120px] sm:w-[150px] md:w-[180px] lg:w-[216px] gap-2 p-2.5 flex items-start absolute ${card.className}`}
-              style={{ rotate: card.rotate }}
-            >
-              <div className="relative self-stretch w-full h-[120px] sm:h-[150px] md:h-[180px] lg:h-[216px] rounded-lg overflow-hidden">
-                <img
-                  className={`absolute object-cover ${card.imageClassName}`}
-                  src={card.imageSrc}
-                  alt="Decor Right"
-                />
-              </div>
-            </motion.div>
+              className={`absolute rounded-xl ${card.className}`}
+              style={{ transform: `rotate(${card.rotate}deg)` }}
+              src={card.imageSrc}
+              alt="Decor Right"
+            />
           ))}
 
           {/* ====================================================== */}
@@ -185,7 +164,7 @@ export const IntroSection = (): JSX.Element => {
           {/* ====================================================== */}
           <motion.div
             variants={staggerParent}
-            className="flex flex-col w-[1097px] items-center gap-[18px] lg:gap-[35px] absolute xl:mt-[8%] 2xl:mt-[4%] left-[calc(50%-549px)]"
+            className="flex flex-col w-[1097px] items-center gap-[18px] lg:gap-[56px] mt-[10%] sm:mt-[0%] absolute xl:mt-[8%] 2xl:mt-[4%] left-[calc(50%-549px)]"
           >
             {/* Inline Logo Inside Main Section */}
             {/* <motion.img
@@ -207,7 +186,7 @@ export const IntroSection = (): JSX.Element => {
             {/* Heading */}
             <motion.h1
               variants={fadeUp}
-              className="text-transparent text-[24px] md:text-[40px] font-[Outfit] lg:text-6xl text-center leading-0 lg:leading-[60px]"
+              className="text-transparent text-[20px] md:text-[40px] font-[Outfit] lg:text-6xl text-center leading-[30px] sm:leading-[60px]"
             >
               <span className="font-bold text-[#dfe5f9b2] tracking-[-1.08px]">
                 Full-Stack Growth Partner
@@ -232,7 +211,7 @@ export const IntroSection = (): JSX.Element => {
             {/* Paragraph */}
             <motion.p
               variants={fadeUp}
-              className="text-dart-contente0e6fa font-[Outfit] text-[16px] md:text-[20px] lg:text-xl text-center w-[330px] md:w-[700px] lg:w-full px-4 lg:px-0 leading-[33px]"
+              className="text-dart-contente0e6fa font-[Outfit] text-[14px] md:text-[20px] lg:text-xl text-center w-[330px] md:w-[700px] lg:w-full px-4 lg:px-0 leading-[25px] sm:leading-[33px]"
             >
               Paid ads, scroll-stopping creatives, email, landing pages, and
               proven strategy <br />
